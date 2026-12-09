@@ -94,7 +94,10 @@ $$\text{Gym Interface}: \quad \text{step}(\mathbf{a}_t) \longrightarrow \left(\m
    * Open BlueStacks → **Settings** (gear icon) → **Advanced**.
    * Toggle **Android Debug Bridge** to **ON**.
    * Verify the default ADB port (usually `127.0.0.1:5037` or `127.0.0.1:5555`).
-3. **Port Forwarding for Frida Gadget**:
+3. **Disable Internet Access (Offline Mode)**:
+   * Turn **Airplane Mode ON** inside BlueStacks (or disable Wi-Fi in Android Settings / block BlueStacks internet via firewall).
+   * This prevents online CDN syncs, ad popups, or forced update prompts from interfering with the pre-bundled offline assets and Frida session.
+4. **Port Forwarding for Frida Gadget**:
    Run the following in PowerShell to forward the embedded Gadget listener:
    ```powershell
    & "C:\Program Files\BlueStacks_nxt\HD-Adb.exe" forward tcp:27042 tcp:27042
@@ -143,14 +146,47 @@ uv pip install -e .
 
 ## 🎮 How to Interact with the Project
 
+### 📋 Exact Run Order (Step-by-Step)
+
+Follow these steps in order every time you start a session:
+
+1. **Launch BlueStacks 5 (Offline + ADB Enabled)**
+   * Make sure **Android Debug Bridge (ADB)** is enabled (`Settings -> Advanced -> Android Debug Bridge = ON`).
+   * Make sure **internet access is turned off** for BlueStacks (e.g., **Airplane Mode ON** or Wi-Fi disabled inside Android) so online CDN checks, ads, or updates don't interfere with the modded offline build.
+2. **Install the Modded APK** *(first time only, or when switching APK versions)*
+   ```powershell
+   .\bluestacks\scripts\install_apk.ps1 -Target v8
+   ```
+3. **Activate the Python Environment**
+   ```powershell
+   .venv\Scripts\Activate.ps1
+   ```
+4. **Boot the Game & Start the Frida Bridge**
+   * Connects ADB (`127.0.0.1:5555`), forwards `tcp:27042`, launches **Cat Blasters 9k** (`com.nekki.catblasters`), and verifies Frida Gadget is listening:
+   ```powershell
+   # One-shot check & auto-boot:
+   sf2-frida --boot
+   # (Or without editable install: .venv\Scripts\python.exe scripts/start_frida_service.py --boot)
+   ```
+   * *Tip for long sessions*: Run `sf2-frida --watch --boot` (or `.\make.bat frida-watch`) in a separate terminal to auto-reconnect if the game restarts.
+5. **Wait for the Game to Load**
+   * Wait a few seconds until the game reaches the **Act 1 Map / Dojo** (the embedded Frida Gadget finishes initializing once Unity loads).
+6. **Run the RL Environment or Controllers**
+   ```powershell
+   # Interactive RL REPL console:
+   sf2-env interactive
+   # (Or: .venv\Scripts\python.exe -m rl_env)
+   ```
+   * From there, you can also run `sf2-actions start`, `sf2-telemetry --pretty --live`, `sf2-tick freeze`, or `.venv\Scripts\python.exe scripts/engine_controller.py`.
+
 ### ⚡ Quick Start in 3 Commands
 
 ```powershell
-# Step 1: Install the latest production APK into BlueStacks
+# Step 1: Install the latest production APK into BlueStacks (first time only)
 .\bluestacks\scripts\install_apk.ps1 -Target v8
 
-# Step 2: Establish the Frida instrumentation bridge
-sf2-frida
+# Step 2: Boot the game, forward tcp:27042, and verify the Frida bridge
+sf2-frida --boot
 
 # Step 3: Open the interactive RL REPL environment
 sf2-env interactive

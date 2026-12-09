@@ -9,7 +9,7 @@ so the game never prompts for external content downloads on launch.
 #>
 
 param(
-    [ValidateSet("original", "modded", "v1", "v2", "v3")]
+    [ValidateSet("original", "modded", "v1", "v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9")]
     [string]$Target = "modded"
 )
 
@@ -21,25 +21,18 @@ if (-not (Test-Path $HD_ADB)) {
 if ($Target -eq "original") {
     $apkName = "SF2_OG.apk"
     $pkgName = "com.nekki.shadowfight"
-} elseif ($Target -eq "v1") {
-    $apkName = "SF2_Modded_v1.apk"
-    $pkgName = "com.nekki.catblasters"
-} elseif ($Target -eq "v2") {
-    $apkName = "SF2_Modded_v2.apk"
-    $pkgName = "com.nekki.catblasters"
-} elseif ($Target -eq "v3") {
-    $apkName = "SF2_Modded_v3.apk"
+} elseif ($Target -match "^v[1-9]$") {
+    $apkName = "SF2_Modded_$Target.apk"
     $pkgName = "com.nekki.catblasters"
 } else {
-    # Default 'modded': Prefer v3 if it exists, then v2, otherwise use v1
-    $v3Path = Join-Path $PSScriptRoot "..\apks\SF2_Modded_v3.apk"
-    $v2Path = Join-Path $PSScriptRoot "..\apks\SF2_Modded_v2.apk"
-    if (Test-Path $v3Path) {
-        $apkName = "SF2_Modded_v3.apk"
-    } elseif (Test-Path $v2Path) {
-        $apkName = "SF2_Modded_v2.apk"
-    } else {
-        $apkName = "SF2_Modded_v1.apk"
+    # Default 'modded': Prefer v8 (production RL target), then v9, v3, v2, v1
+    $apkName = "SF2_Modded_v8.apk"
+    foreach ($candidate in @("v8", "v9", "v3", "v2", "v1")) {
+        $candidatePath = Join-Path $PSScriptRoot "..\apks\SF2_Modded_$candidate.apk"
+        if (Test-Path $candidatePath) {
+            $apkName = "SF2_Modded_$candidate.apk"
+            break
+        }
     }
     $pkgName = "com.nekki.catblasters"
 }
