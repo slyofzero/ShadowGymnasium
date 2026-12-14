@@ -22,7 +22,7 @@ APKTOOL_SRC = os.path.join(CACHE_DIR, "apktool_src")
 APKTOOL_JAR = os.path.join(ROOT_DIR, "modding", "tools", "apktool.jar")
 UBER_SIGNER = os.path.join(ROOT_DIR, "modding", "tools", "uber-apk-signer.jar")
 CAT_ICON_SRC = os.path.join(ROOT_DIR, "modding", "assets", "icons", "cat_blasters_icon_512.png")
-OUTPUT_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v8.apk")
+OUTPUT_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v12.apk")
 ORIGINAL_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_OG.apk")
 
 # Configuration: Number of rounds to win per match (default: 5)
@@ -36,7 +36,7 @@ def arm64_movz(rd: int, imm16: int) -> bytes:
     return val.to_bytes(4, "little")
 
 
-# Protection rule: SF2_Modded_v1.apk through v7.apk must NEVER be overwritten!
+# Protection rule: SF2_Modded_v1.apk through v11.apk must NEVER be overwritten!
 PROTECTED_V1_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v1.apk")
 PROTECTED_V2_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v2.apk")
 PROTECTED_V3_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v3.apk")
@@ -44,6 +44,10 @@ PROTECTED_V4_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v4.a
 PROTECTED_V5_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v5.apk")
 PROTECTED_V6_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v6.apk")
 PROTECTED_V7_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v7.apk")
+PROTECTED_V8_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v8.apk")
+PROTECTED_V9_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v9.apk")
+PROTECTED_V10_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v10.apk")
+PROTECTED_V11_APK = os.path.join(ROOT_DIR, "bluestacks", "apks", "SF2_Modded_v11.apk")
 if os.path.abspath(OUTPUT_APK) in (
     os.path.abspath(PROTECTED_V1_APK),
     os.path.abspath(PROTECTED_V2_APK),
@@ -52,8 +56,12 @@ if os.path.abspath(OUTPUT_APK) in (
     os.path.abspath(PROTECTED_V5_APK),
     os.path.abspath(PROTECTED_V6_APK),
     os.path.abspath(PROTECTED_V7_APK),
+    os.path.abspath(PROTECTED_V8_APK),
+    os.path.abspath(PROTECTED_V9_APK),
+    os.path.abspath(PROTECTED_V10_APK),
+    os.path.abspath(PROTECTED_V11_APK),
 ):
-    raise ValueError("SF2_Modded_v1 through v7 are protected milestones! Target v8 or higher!")
+    raise ValueError("SF2_Modded_v1 through v11 are protected milestones! Target v12 or higher!")
 
 # Mapping of Dojo Unity textures
 TARGET_ASSETS = {

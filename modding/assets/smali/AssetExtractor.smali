@@ -36,7 +36,7 @@
     :cond_0
     # 1. Check if bundles exist
     new-instance v1, Ljava/io/File;
-    const-string v2, "gamedata/.all_packs_v2"
+    const-string v2, "gamedata/.all_packs_v3"
     invoke-direct {v1, v0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     invoke-virtual {v1}, Ljava/io/File;->exists()Z
@@ -86,6 +86,18 @@
     invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
 
     const-string v1, "gamedata/bundles/ZONE_IM"
+    invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
+
+    const-string v1, "gamedata/bundles/ZONE_RAID"
+    invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
+
+    const-string v1, "gamedata/bundles/CLANS"
+    invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
+
+    const-string v1, "gamedata/bundles/VOLCANO_SET"
+    invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
+
+    const-string v1, "gamedata/bundles/AZTEC_24"
     invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
 
     const-string v1, "gamedata/bundles/EVENTS/EVENTS_COMMON"
@@ -152,14 +164,14 @@
     invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
 
     new-instance v1, Ljava/io/File;
-    const-string v2, "gamedata/.all_packs_v2"
+    const-string v2, "gamedata/.all_packs_v3"
     invoke-direct {v1, v0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
     invoke-virtual {v1}, Ljava/io/File;->createNewFile()Z
 
     :goto_user_check
-    # 2. Check if userdata/.provisioned_v4 exists
+    # 2. Check if userdata/.provisioned_v7 exists
     new-instance v1, Ljava/io/File;
-    const-string v2, "userdata/.provisioned_v4"
+    const-string v2, "userdata/.provisioned_v7"
     invoke-direct {v1, v0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
     invoke-virtual {v1}, Ljava/io/File;->exists()Z
@@ -203,7 +215,7 @@
     invoke-static {p0, v0, v1}, Lcom/nekki/catblasters/AssetExtractor;->copyAsset(Landroid/content/Context;Ljava/io/File;Ljava/lang/String;)V
 
     new-instance v1, Ljava/io/File;
-    const-string v2, "userdata/.provisioned_v4"
+    const-string v2, "userdata/.provisioned_v7"
     invoke-direct {v1, v0, v2}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
     invoke-virtual {v1}, Ljava/io/File;->createNewFile()Z
 

@@ -15,6 +15,7 @@ os.makedirs(BUNDLES_DIR, exist_ok=True)
 # Target story zones and core packs
 TARGET_PACK_NAMES = [
     "ANIMATIONS",
+    "MODELS",
     "VERSIONAL_CONFIGS",
     "VERSIONAL_ASSETS",
     "ZONE_1",

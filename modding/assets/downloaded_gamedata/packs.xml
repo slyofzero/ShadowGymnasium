@@ -1,5 +1,6 @@
 <Packs>
   <Pack Name="ANIMATIONS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/animations_19-59-43_18_09_2026_7a2da5a269d40489b3a99573fc43f7b0_3580520704_android" Version="2.46.0" Attach="1" Hash="550EDCCB34072EBDFA547A4D142394E5" Priority="0" />
+  <Pack Name="MODELS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/models_13-11-13_21_09_2026_6de7c56d02f04b7c96b209379216ff96_2602702795_android" Version="2.46.0" Attach="1" Hash="0FE1A6E3BB7C56AED789A8694B93E5C6" Priority="0" />
   <Pack Name="VERSIONAL_ASSETS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/versional_assets_12-53-54_31_01_2025_6b2b272b3ffa03004bd3222a62eb3da3_3848581497_android" Version="2.46.0" Attach="1" Hash="560DDB1F54336B6E8DECE7FD3A00D5B0" Priority="0" />
   <Pack Name="VERSIONAL_CONFIGS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/versional_configs_18-24-12_28_09_2026_9992a88f759f730f0885c05d8e24c266_1365267798_android" Version="2.46.0" Attach="1" Hash="11A0181490661C9D3733A8BFE05A57CD" Priority="0" />
   <Pack Name="ZONE_1" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_1_16-37-26_06_06_2025_46e02e552ef30c0406537fdda39d8008_1654772078_android" Version="2.46.0" Attach="1" Hash="DA0CF9F86426D10EA0CB084E108582BC" Priority="0" />
@@ -29,4 +30,8 @@
   <Pack Name="EVENTS/SUMMER_FEST_25" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/summer_fest_25_19-10-02_17_07_2026_9c290415ea64fdce191013a1bb54bdcd_1611062506_android" Version="2.46.0" Attach="1" Hash="A1A9478898EA0097F4C3D13746AC3917" Priority="0" />
   <Pack Name="EVENTS/SUMMER_FEST_26" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/summer_fest_26_16-46-54_12_08_2026_a56479517bdde6e5da1d0548955ffa18_572379351_android" Version="2.46.0" Attach="1" Hash="E3394F0F903A5472E6B4CB8CF1406731" Priority="0" />
   <Pack Name="EVENTS/MA_FEST_26" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/ma_fest_26_18-31-06_21_09_2026_93dfc29dd33930ad2b77a53a9e06bc48_2966803602_android" Version="2.46.0" Attach="1" Hash="8D30FF50FD7BFB32522FFAA5F7ED5975" Priority="0" />
+  <Pack Name="AZTEC_24" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/aztec_24_15-38-51_07_02_2025_1d0222deb887ca0d6a4c5c91302a5a34_206887614_android" Version="2.46.0" Attach="1" Hash="85B62F7F7BA0E5946022124EA31EE44E" Priority="0" />
+  <Pack Name="CLANS" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/clans_18-24-12_28_09_2026_fc1c47555287f42f79c47b566c39d318_3884215909_android" Version="2.46.0" Attach="1" Hash="57BF185A9E8B218FB61589A898910210" Priority="0" />
+  <Pack Name="VOLCANO_SET" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/volcano_set_15-38-51_07_02_2025_d95b9c7d45cf3a13b491dfb8c5f91575_397318556_android" Version="2.46.0" Attach="1" Hash="1FD2D162205441AE06F4B87127C15D34" Priority="0" />
+  <Pack Name="ZONE_RAID" Url="https://assets.nekki.com/shadowfight/unity_packs/SF2_free/zone_raid_14-22-21_12_05_2026_19706deb603ed26a2bc25e8538b3e855_740907506_android" Version="2.46.0" Attach="1" Hash="AE4F96B71484EFDDF84760D94EC476F5" Priority="0" />
 </Packs>
