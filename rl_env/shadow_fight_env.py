@@ -49,7 +49,12 @@ from scripts.engine_controller import (
     ENGINE_ACTION_MAP,
     SF2EngineController,
 )
-from scripts.game_actions import SF2GameActions
+from scripts.game_actions import (
+    SF2GameActions,
+    apply_loadout,
+    list_available_opponents,
+    parse_fight_and_difficulty,
+)
 from scripts.start_frida_service import ensure_frida_bridge, test_frida_connection
 from scripts.stream_telemetry import SF2TelemetryStreamer
 from scripts.tick_controller import SF2TickController
@@ -168,13 +173,70 @@ class ShadowFightEnv:
             self._is_connected = ok_actions and ok_clock and ok_engine and ok_telemetry
         return self._is_connected
 
-    def start(self, timeout: float = 20.0) -> dict[str, Any] | None:
+    def set_difficulty(self, level: str | float | None) -> str | None:
+        """Sets the live difficulty balancer ('easy', 'medium', 'hard', 'insane', 'impossible', numeric factor, or None)."""
+        if not self._is_connected:
+            self.connect()
+        return self.actions.set_difficulty(level)
+
+    def set_fill_magic(self, enabled: bool = True) -> bool:
+        """Enables or disables automatic full magic bar at the start of every round."""
+        if not self._is_connected:
+            self.connect()
+        return self.actions.set_fill_magic(enabled)
+
+    def fill_magic(self) -> bool:
+        """Instantly fills the player's magic bar to 100% on the Unity main thread."""
+        if not self._is_connected:
+            self.connect()
+        return self.actions.fill_magic()
+
+    def equip(self, query: str, slot: str | None = None) -> dict[str, Any]:
+        """Equips any Weapon, Armor, Helm, Ranged, or Magic item onto the player (exact ID or substring match)."""
+        if not self._is_connected:
+            self.connect()
+        return self.actions.equip(query, slot=slot)
+
+    def list_equipment(self, slot: str | None = None, query: str | None = None) -> list[dict[str, Any]]:
+        """Lists available equipment items from the live game database."""
+        if not self._is_connected:
+            self.connect()
+        return self.actions.list_equipment(slot=slot, query=query)
+
+    def start(
+        self,
+        fight_id: str | list[str] | None = None,
+        difficulty: str | float | None = None,
+        helm: str | None = None,
+        armor: str | None = None,
+        weapon: str | None = None,
+        ranged: str | None = None,
+        magic: str | None = None,
+        fill_magic: bool = False,
+        timeout: float = 20.0,
+    ) -> dict[str, Any] | None:
         """
-        Starts the fight, freezes game ticks, and advances 1 tick.
+        Starts the fight (optionally selecting opponent FightIDS, difficulty, and player equipment),
+        freezes game ticks, and advances 1 tick. Passing 'NULL' for any gear slot unequips it.
         The resulting tick from telemetry becomes env.state.
         """
         if not self._is_connected:
             self.connect()
+
+        apply_loadout(
+            self.actions,
+            helm=helm,
+            armor=armor,
+            weapon=weapon,
+            ranged=ranged,
+            magic=magic,
+        )
+
+        parsed_fight, parsed_diff = parse_fight_and_difficulty(fight_id, difficulty)
+        if parsed_diff is not None:
+            self.actions.set_difficulty(parsed_diff)
+        if fill_magic:
+            self.actions.set_fill_magic(True)
 
         self.telemetry.reset_metadata()
         self._last_announced_round = 0
@@ -183,7 +245,7 @@ class ShadowFightEnv:
         self.clock.enable_auto_freeze(True)
 
         # Trigger native fight start / restart
-        self.actions.start_fight()
+        self.actions.start_fight(fight_id=parsed_fight)
 
         # Wait until round start auto-freeze fires (or timeout)
         frozen = self.clock.wait_for_auto_freeze(timeout=timeout)
@@ -287,6 +349,10 @@ class ShadowFightEnv:
 
         new_speed = self.clock.set_speed(float(speed))
         return new_speed
+
+    def list_opponents(self, zone: str | None = None, query: str | None = None) -> list[str]:
+        """Lists all available FightIDS across all zones and modes."""
+        return list_available_opponents(zone=zone, query=query)
 
     def pause(self) -> bool:
         """Pauses the fight in-engine via the native pause screen."""
@@ -559,7 +625,36 @@ def main():
     subparsers.add_parser("interactive", help="Launch interactive control REPL (default)")
 
     # start
-    subparsers.add_parser("start", help="env.start(): start fight, freeze, step 1 -> env.state")
+    start_p = subparsers.add_parser("start", help="env.start(): start fight, freeze, step 1 -> env.state")
+    start_p.add_argument(
+        "--opponent",
+        "--fight",
+        dest="opponent",
+        type=str,
+        default=None,
+        help="Opponent FightIDS (e.g. 'zone_1|tournament|24', 'zone_1|tournament|24|easy', or 'zone_1|tournament|24|3.5')",
+    )
+    start_p.add_argument(
+        "--difficulty",
+        type=str,
+        default=None,
+        help="Fight difficulty preset (easy, medium, normal, hard, insane, impossible, none) or numeric scaling factor (e.g. 0.5, 1.0, 3.5, 6.0)",
+    )
+    start_p.add_argument("--helm", type=str, default=None, help="Player helmet ID/query, or NULL for unequipped")
+    start_p.add_argument("--armor", type=str, default=None, help="Player armor ID/query, or NULL for unequipped")
+    start_p.add_argument("--weapon", type=str, default=None, help="Player weapon ID/query, or NULL for unequipped")
+    start_p.add_argument("--ranged", type=str, default=None, help="Player ranged weapon ID/query, or NULL for unequipped")
+    start_p.add_argument("--magic", type=str, default=None, help="Player magic ID/query, or NULL for unequipped")
+    start_p.add_argument(
+        "--fill-magic",
+        action="store_true",
+        help="Automatically fill the player's magic bar to 100%% at the start of every round",
+    )
+    start_p.add_argument(
+        "--keep-alive",
+        action="store_true",
+        help="Keep the Frida difficulty hook alive until Ctrl+C (for manual play in BlueStacks)",
+    )
 
     # freeze
     subparsers.add_parser("freeze", help="env.freeze(): freeze physics immediately")
@@ -605,7 +700,27 @@ def main():
     # state
     subparsers.add_parser("state", help="env.get_state(): print current combat state")
 
+    # equip
+    equip_p = subparsers.add_parser("equip", help="env.equip(item): equip any Weapon/Armor/Helm/Ranged/Magic on player")
+    equip_p.add_argument("item", help="Item ID or substring (e.g. WEAPON_KATANA, spear, nunchaku)")
+    equip_p.add_argument("--slot", default=None, choices=["Weapon", "Armor", "Helm", "Ranged", "Magic"])
+
+    # gear
+    gear_p = subparsers.add_parser("gear", help="env.list_equipment(): list available items in the game")
+    gear_p.add_argument("--slot", default=None, choices=["Weapon", "Armor", "Helm", "Ranged", "Magic"])
+    gear_p.add_argument("--query", default=None, help="Optional substring filter (e.g. spear, katana)")
+
+    # opponents
+    opp_p = subparsers.add_parser("opponents", help="env.list_opponents(): list all FightIDS across all zones & modes")
+    opp_p.add_argument("--zone", default=None, help="Optional zone filter (e.g. ZONE_7, ZONE_2)")
+    opp_p.add_argument("--query", default=None, help="Optional substring filter (e.g. survival, challenge, titan)")
+
     args = parser.parse_args()
+
+    if args.command == "opponents":
+        opps = list_available_opponents(zone=args.zone, query=args.query)
+        print(json.dumps({"count": len(opps), "opponents": opps}, indent=2))
+        return
 
     env = ShadowFightEnv()
     if not env.connect():
@@ -616,8 +731,34 @@ def main():
         if not args.command or args.command == "interactive":
             run_interactive(env)
         elif args.command == "start":
-            st = env.start()
+            st = env.start(
+                fight_id=args.opponent,
+                difficulty=args.difficulty,
+                helm=args.helm,
+                armor=args.armor,
+                weapon=args.weapon,
+                ranged=args.ranged,
+                magic=args.magic,
+                fill_magic=args.fill_magic,
+            )
             print(json.dumps(st, indent=2))
+            _, parsed_diff = parse_fight_and_difficulty(args.opponent, args.difficulty)
+            if parsed_diff or args.fill_magic:
+                if args.keep_alive:
+                    print("[INFO] Live hooks active. Unfreezing & keeping session alive (Ctrl+C to stop)...")
+                    env.unfreeze()
+                    import time
+                    try:
+                        while True:
+                            time.sleep(1.0)
+                    except KeyboardInterrupt:
+                        pass
+                else:
+                    print(
+                        f"[TIP] Difficulty '{parsed_diff}' hook only stays active while Python is connected. "
+                        "For manual play, add --keep-alive or use 'sf2-env interactive'.",
+                        file=sys.stderr,
+                    )
         elif args.command == "freeze":
             frozen = env.freeze()
             print(f"[SUCCESS] Frozen: {frozen}")
@@ -648,6 +789,12 @@ def main():
         elif args.command == "state":
             st = env.get_state()
             print(json.dumps(st, indent=2))
+        elif args.command == "equip":
+            res = env.equip(args.item, slot=args.slot)
+            print(json.dumps(res, indent=2))
+        elif args.command == "gear":
+            items = env.list_equipment(slot=args.slot, query=args.query)
+            print(json.dumps(items, indent=2))
     finally:
         if args.command in ("start", "freeze", "step"):
             pass
