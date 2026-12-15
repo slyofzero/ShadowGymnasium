@@ -1,0 +1,897 @@
+{
+  "total": 223,
+  "weapons": [
+    {
+      "id": "Fists",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_XMAS14_CANES",
+      "display_name": "Candy Canes"
+    },
+    {
+      "id": "WEAPON_HW14_BROOM",
+      "display_name": "Broomstick"
+    },
+    {
+      "id": "WEAPON_HW15_BROOM",
+      "display_name": "Devil's broom"
+    },
+    {
+      "id": "WEAPON_STARTER_PACK_TONFA",
+      "display_name": "Rabid Tonfas"
+    },
+    {
+      "id": "WEAPON_NUNCHAKU",
+      "display_name": "Nunchacku"
+    },
+    {
+      "id": "WEAPON_XMAS15_CANES",
+      "display_name": "Caramel Shuang Gou"
+    },
+    {
+      "id": "WEAPON_1_HW16_SET",
+      "display_name": "Dissector of hopes"
+    },
+    {
+      "id": "WEAPON_2_HW16_SET",
+      "display_name": "Pain and Panic"
+    },
+    {
+      "id": "WEAPON_HW17_DAGGERS",
+      "display_name": "Death's Jaw"
+    },
+    {
+      "id": "WEAPON_HW17_STAFF",
+      "display_name": "Voodoo Spine"
+    },
+    {
+      "id": "WEAPON_XMAS16_CANDY",
+      "display_name": "Candy Rage"
+    },
+    {
+      "id": "WEAPON_XMAS16_GLAIVE",
+      "display_name": "Ringing Spruce Whirl"
+    },
+    {
+      "id": "WEAPON_NY18_AXES",
+      "display_name": "Surprise Waffles"
+    },
+    {
+      "id": "WEAPON_NY18_MACE",
+      "display_name": "Caramel Boom"
+    },
+    {
+      "id": "WEAPON_VAL18_PANDA",
+      "display_name": "Panda Cuddles"
+    },
+    {
+      "id": "WEAPON_CHNY18_STAFF",
+      "display_name": "Chinese Dragon Staff"
+    },
+    {
+      "id": "WEAPON_1_HW19_SET",
+      "display_name": "Winged Darkness` Claws"
+    },
+    {
+      "id": "WEAPON_2_HW19_SET",
+      "display_name": "Blade of Eternal Pain"
+    },
+    {
+      "id": "NY20_WEAPON_CANDY",
+      "display_name": "Candy Rage"
+    },
+    {
+      "id": "NY20_WEAPON_GLAIVE",
+      "display_name": "Ringing spruce whirl"
+    },
+    {
+      "id": "NY20_WEAPON_AXES",
+      "display_name": "Surprise Waffles"
+    },
+    {
+      "id": "NY20_WEAPON_MACE",
+      "display_name": "Caramel Boom"
+    },
+    {
+      "id": "NY21_WEAPON_ICEKNUCKLES",
+      "display_name": "Fruit Icicle"
+    },
+    {
+      "id": "WEAPON_CHNY20_PANDA",
+      "display_name": "Panda Cuddles"
+    },
+    {
+      "id": "WEAPON_CHNY20_STAFF",
+      "display_name": "Chinese Dragon Staff"
+    },
+    {
+      "id": "WEAPON_CHNY21_FAN",
+      "display_name": "Festive fans"
+    },
+    {
+      "id": "WEAPON_CHNY21_JIAN",
+      "display_name": "Victorious jian"
+    },
+    {
+      "id": "WEAPON_VAL20_SAI",
+      "display_name": "Vermeil Fangs"
+    },
+    {
+      "id": "WEAPON_VAL20_TRIDENT",
+      "display_name": "Fatemaker"
+    },
+    {
+      "id": "WEAPON_VAL20_FANS",
+      "display_name": "Fans Of Passion"
+    },
+    {
+      "id": "WEAPON_IND21_KERIS",
+      "display_name": "Krises of an Intercessor"
+    },
+    {
+      "id": "WEAPON_IND21_GLAIVEBOW",
+      "display_name": "Demon Slayer"
+    },
+    {
+      "id": "WEAPON_AE21_SPEAR",
+      "display_name": "Hand of Prairie"
+    },
+    {
+      "id": "WEAPON_SUMMER21_TRIDENT",
+      "display_name": "Conqueror Of The Seas"
+    },
+    {
+      "id": "WEAPON_SUMMER21_SWORD",
+      "display_name": "Beach Punisher"
+    },
+    {
+      "id": "WEAPON_C4_Z1_WARLOCK_STAFF",
+      "display_name": "Shepherd's Staff"
+    },
+    {
+      "id": "WEAPON_BP_S1_GUARDIAN",
+      "display_name": "Beast's Fury"
+    },
+    {
+      "id": "WEAPON_CHNY22_SPEAR",
+      "display_name": "Tiger's Roar"
+    },
+    {
+      "id": "WEAPON_BP_S2_SKANDA",
+      "display_name": "Rage of Indra"
+    },
+    {
+      "id": "WEAPON_MINI_EVENT_PERNACH",
+      "display_name": "Finger of God"
+    },
+    {
+      "id": "WEAPON_MINI_EVENT_STUFF",
+      "display_name": "Bane Spore"
+    },
+    {
+      "id": "WEAPON_MINI_EVENT_KNIFE",
+      "display_name": "Insatiable Blades"
+    },
+    {
+      "id": "WEAPON_BP_S3_WIND_MAKER",
+      "display_name": "Wolf's Grin"
+    },
+    {
+      "id": "WEAPON_BP_S4_SCRIPTWRITER",
+      "display_name": "Don't cross the director!"
+    },
+    {
+      "id": "WEAPON_BP_S5_TIME_SHIFTER",
+      "display_name": "Snowpiercer"
+    },
+    {
+      "id": "WEAPON_RAIDSTARTER_SUPER_SABERS",
+      "display_name": "Lord of the Flame's Swords"
+    },
+    {
+      "id": "WEAPON_SWORD_NY23_PAID_OFFER",
+      "display_name": "Devotion"
+    },
+    {
+      "id": "WEAPON_SHADOW_DAISHO",
+      "display_name": "Hero's Will"
+    },
+    {
+      "id": "WEAPON_CYBER_DRAGON_KUSARIGAMA",
+      "display_name": "Matter Splitter"
+    },
+    {
+      "id": "WEAPON_NY2024_MUSKET",
+      "display_name": "Fury of Austerlitz"
+    },
+    {
+      "id": "WEAPON_CNY2024",
+      "display_name": "Sunstroke"
+    },
+    {
+      "id": "WEAPON_8MARCH_24",
+      "display_name": "Weeper's Sorrow"
+    },
+    {
+      "id": "WEAPON_INDIA_24",
+      "display_name": "Soul's Lot"
+    },
+    {
+      "id": "WEAPON_SCYTHE_FALL_24",
+      "display_name": "Hope Eater"
+    },
+    {
+      "id": "WEAPON_SICKLE_FALL_24",
+      "display_name": "False Gods"
+    },
+    {
+      "id": "WEAPON_SCYTHE_FALL_26",
+      "display_name": "Guardian of the Fall"
+    },
+    {
+      "id": "WEAPON_SICKLE_FALL_26",
+      "display_name": "Last Harvest"
+    },
+    {
+      "id": "WEAPON_DAGGERS_HW_24",
+      "display_name": "Loa Twins"
+    },
+    {
+      "id": "WEAPON_AZTEC_24",
+      "display_name": "Judge's Cleaver"
+    },
+    {
+      "id": "WEAPON_NEW_YEAR_25",
+      "display_name": "Lost Desire"
+    },
+    {
+      "id": "WEAPON_FOREST_DEMON_25",
+      "display_name": "Witch's Cantata"
+    },
+    {
+      "id": "WEAPON_KUSARIGAMA_STRIKING_FALKON_25",
+      "display_name": "Striking Falcon"
+    },
+    {
+      "id": "WEAPON_FUTURIST_25",
+      "display_name": "Hadronic Decay"
+    },
+    {
+      "id": "WEAPON_GLAIVE_25",
+      "display_name": "God Eater"
+    },
+    {
+      "id": "WEAPON_RITUAL_25",
+      "display_name": "Ashes of Generations"
+    },
+    {
+      "id": "WEAPON_NUNCHAKU_DANCEOFSTATIC_25",
+      "display_name": "Dance of Static"
+    },
+    {
+      "id": "WEAPON_KUSARIGAMA_SILENT_MOON_25",
+      "display_name": "Silent Moon"
+    },
+    {
+      "id": "WEAPON_ORDERS_OATH_25",
+      "display_name": "Order’s Oath"
+    },
+    {
+      "id": "WEAPON_SEERS_STAFF_25",
+      "display_name": "Seer's Staff"
+    },
+    {
+      "id": "WEAPON_KNUCKLES_SPARKS_OF_PROMETHEUS_25",
+      "display_name": "Sparks of Prometheus"
+    },
+    {
+      "id": "WEAPON_NAGINATA_GIFT_25",
+      "display_name": "Curse of Teramori"
+    },
+    {
+      "id": "WEAPON_SWORD_SHADOW_LORD_25",
+      "display_name": "Shadow Lord"
+    },
+    {
+      "id": "WEAPON_SWORD_OLD_KING_25",
+      "display_name": "Old King"
+    },
+    {
+      "id": "WEAPON_KATANA_FLAVOR_OF_DEMISE_25",
+      "display_name": "Flavor of Demise"
+    },
+    {
+      "id": "WEAPON_KUSARIGAMA_CLAW_OF_WISDOM_26",
+      "display_name": "Claw of Wisdom"
+    },
+    {
+      "id": "WEAPON_BLADES_OF_FAITH_26",
+      "display_name": "Iris Warblade"
+    },
+    {
+      "id": "WEAPON_HEART_OF_LILY_26",
+      "display_name": "Lily's Heart"
+    },
+    {
+      "id": "WEAPON_DIESEL_SCREAM_26",
+      "display_name": "Diesel's Roar"
+    },
+    {
+      "id": "WEAPON_JASPER_SUNSET_26",
+      "display_name": "Jasper Sunset"
+    },
+    {
+      "id": "WEAPON_DRAGONS_GIFT_26",
+      "display_name": "Dragon's Gift"
+    },
+    {
+      "id": "WEAPON_SONG_OF_INEVITABILITY_26",
+      "display_name": "Song of Inevitability"
+    },
+    {
+      "id": "WEAPON_DANCE_OF_DRAGONS_26",
+      "display_name": "Dance of Dragons"
+    },
+    {
+      "id": "WEAPON_KNIVES",
+      "display_name": "Knives"
+    },
+    {
+      "id": "WEAPON_KNUCKLES",
+      "display_name": "Knuckles"
+    },
+    {
+      "id": "WEAPON_SAI",
+      "display_name": "Sai"
+    },
+    {
+      "id": "WEAPON_STEEL_BATONS",
+      "display_name": "Steel Batons"
+    },
+    {
+      "id": "WEAPON_NINJA_SWORD",
+      "display_name": "Ninja Sword"
+    },
+    {
+      "id": "WEAPON_MACHETE",
+      "display_name": "Machetes"
+    },
+    {
+      "id": "WEAPON_DAGGERS",
+      "display_name": "Daggers"
+    },
+    {
+      "id": "WEAPON_SUPER_KUSARIGAMA",
+      "display_name": "Blood Reaper"
+    },
+    {
+      "id": "WEAPON_NAGINATA",
+      "display_name": "Naginata"
+    },
+    {
+      "id": "WEAPON_CRESCENT_KNIVES",
+      "display_name": "Crescent Knives"
+    },
+    {
+      "id": "WEAPON_TONFA",
+      "display_name": "Tonfas"
+    },
+    {
+      "id": "WEAPON_SUPER_HAMMERS",
+      "display_name": "Imhotep Pounders"
+    },
+    {
+      "id": "WEAPON_STAFF",
+      "display_name": "Staff"
+    },
+    {
+      "id": "WEAPON_KERIS",
+      "display_name": "Krises"
+    },
+    {
+      "id": "WEAPON_SUPER_AXES",
+      "display_name": "Harrier Hooks"
+    },
+    {
+      "id": "WEAPON_SWORDS",
+      "display_name": "Swords"
+    },
+    {
+      "id": "WEAPON_SHUANG_GOU",
+      "display_name": "Shuang Gou"
+    },
+    {
+      "id": "WEAPON_STEEL_NUNCHAKU",
+      "display_name": "Steel Nunchacku"
+    },
+    {
+      "id": "WEAPON_SUPER_SPEAR",
+      "display_name": "The Sting"
+    },
+    {
+      "id": "WEAPON_HW14_SCYTHE",
+      "display_name": "Grim Scythe"
+    },
+    {
+      "id": "WEAPON_HW15_SCYTHE",
+      "display_name": "Blade Of Death"
+    },
+    {
+      "id": "WEAPON_KATANA",
+      "display_name": "Katana"
+    },
+    {
+      "id": "WEAPON_STILETTOS",
+      "display_name": "Stilettos"
+    },
+    {
+      "id": "WEAPON_HEAVY_STAFF",
+      "display_name": "Heavy Staff"
+    },
+    {
+      "id": "WEAPON_AXES",
+      "display_name": "Axes"
+    },
+    {
+      "id": "WEAPON_BIG_SWORDS",
+      "display_name": "Big Swords"
+    },
+    {
+      "id": "WEAPON_STEEL_CLAWS",
+      "display_name": "Steel Claws"
+    },
+    {
+      "id": "WEAPON_SUPER_BIG_SWORD",
+      "display_name": "Devastator"
+    },
+    {
+      "id": "WEAPON_CHINESE_SABERS",
+      "display_name": "Oriental Sabers"
+    },
+    {
+      "id": "WEAPON_YARI",
+      "display_name": "Yari"
+    },
+    {
+      "id": "WEAPON_SUPER_GLAIVE",
+      "display_name": "Sapphire Fang"
+    },
+    {
+      "id": "WEAPON_WANDERER_STAFF",
+      "display_name": "Wanderer's Staff"
+    },
+    {
+      "id": "WEAPON_BUTTERFLY_SWORDS",
+      "display_name": "Butterfly Swords"
+    },
+    {
+      "id": "WEAPON_LABRYS_AXES",
+      "display_name": "Labryses"
+    },
+    {
+      "id": "WEAPON_GOLDEN_KATANA",
+      "display_name": "Golden Katana"
+    },
+    {
+      "id": "WEAPON_SUPER_KHOPESH",
+      "display_name": "Pharaoh’s Khopeshes"
+    },
+    {
+      "id": "WEAPON_MACES",
+      "display_name": "Maces"
+    },
+    {
+      "id": "WEAPON_TWO_HANDED_CUDGEL",
+      "display_name": "Two-handed Cudgel"
+    },
+    {
+      "id": "WEAPON_GLAIVE",
+      "display_name": "Glaive"
+    },
+    {
+      "id": "WEAPON_KUSARIGAMA",
+      "display_name": "Kusarigama"
+    },
+    {
+      "id": "WEAPON_SUPER_KNUCKLES",
+      "display_name": "Coral Prickles"
+    },
+    {
+      "id": "WEAPON_HEAVY_KUSARIGAMA",
+      "display_name": "Heavy Kusarigama"
+    },
+    {
+      "id": "WEAPON_SICKLES",
+      "display_name": "Sickles"
+    },
+    {
+      "id": "WEAPON_MOON_SABERS",
+      "display_name": "Moon Sabers"
+    },
+    {
+      "id": "WEAPON_TWO_HANDED_MACE",
+      "display_name": "Two-handed Mace"
+    },
+    {
+      "id": "WEAPON_SUPER_STAFF",
+      "display_name": "Staff of Night"
+    },
+    {
+      "id": "WEAPON_MAGARI_YARI",
+      "display_name": "Magari Yari"
+    },
+    {
+      "id": "WEAPON_SILVER_GLAIVE",
+      "display_name": "Silver Glaive"
+    },
+    {
+      "id": "WEAPON_DADAO",
+      "display_name": "Dadao"
+    },
+    {
+      "id": "WEAPON_BATTLE_HAMMERS",
+      "display_name": "Battle Hammers"
+    },
+    {
+      "id": "WEAPON_SUPER_SAI",
+      "display_name": "Harbinger Sai"
+    },
+    {
+      "id": "WEAPON_DADAO_JANISSARY",
+      "display_name": "Ronin's Dadao"
+    },
+    {
+      "id": "WEAPON_NORTHERN_HAMMER",
+      "display_name": "Northern Hammer"
+    },
+    {
+      "id": "WEAPON_SILVER_SPEAR",
+      "display_name": "Silver Spear"
+    },
+    {
+      "id": "WEAPON_INDIAN_KATAR",
+      "display_name": "Katars"
+    },
+    {
+      "id": "WEAPON_Z6_NUNCHAKU",
+      "display_name": "Heavy Nunchacku"
+    },
+    {
+      "id": "WEAPON_Z6_KNIVES",
+      "display_name": "Meteorite Knives"
+    },
+    {
+      "id": "WEAPON_TRIDENT",
+      "display_name": "Trident"
+    },
+    {
+      "id": "WEAPON_SHARP_TONFA",
+      "display_name": "Blade Tonfas"
+    },
+    {
+      "id": "WEAPON_CEREMONIAL_SHUANG_GOU",
+      "display_name": "Ceremonial Shuang Gou"
+    },
+    {
+      "id": "WEAPON_SUPER_SABERS",
+      "display_name": "Ornamental Sabers"
+    },
+    {
+      "id": "WEAPON_SUPER_DAISHO",
+      "display_name": "Daisho"
+    },
+    {
+      "id": "WEAPON_STRANGER_KNUCKLES",
+      "display_name": "Spiny Knuckles"
+    },
+    {
+      "id": "WEAPON_MORNING_STARS",
+      "display_name": "Morning Stars"
+    },
+    {
+      "id": "WEAPON_SUPER_LEECHES",
+      "display_name": "Leeches"
+    },
+    {
+      "id": "WEAPON_ELEGANT_STAFF",
+      "display_name": "Elegant Staff"
+    },
+    {
+      "id": "WEAPON_BARBED_GLAIVE",
+      "display_name": "Barbed Glaive"
+    },
+    {
+      "id": "WEAPON_SUPER_DRAGON_TEETH",
+      "display_name": "Dragon Teeth"
+    },
+    {
+      "id": "WEAPON_KUKRIS",
+      "display_name": "Kukris"
+    },
+    {
+      "id": "WEAPON_FLAYER_CLAWS",
+      "display_name": "Flayer Claws"
+    },
+    {
+      "id": "WEAPON_QUENCHED_SAI",
+      "display_name": "Quenched Sai"
+    },
+    {
+      "id": "WEAPON_KEEN_KATANA",
+      "display_name": "Keen Katana"
+    },
+    {
+      "id": "WEAPON_SUPER_FANS",
+      "display_name": "Emerald Cutters"
+    },
+    {
+      "id": "WEAPON_TEC_KNIVES",
+      "display_name": "Hack Knives"
+    },
+    {
+      "id": "WEAPON_COMPOSITE_SCYTHE",
+      "display_name": "Reaver"
+    },
+    {
+      "id": "WEAPON_SECTIONAL_SCYTHE",
+      "display_name": "Mowers"
+    },
+    {
+      "id": "WEAPON_TEC_GLAIVE",
+      "display_name": "Fretsaw"
+    },
+    {
+      "id": "WEAPON_TONFA_GUNS",
+      "display_name": "Blaster Tonfas"
+    },
+    {
+      "id": "WEAPON_COMPOSITE_STAFF",
+      "display_name": "Telescopic Staff"
+    },
+    {
+      "id": "WEAPON_COMPOSITE_SPEAR",
+      "display_name": "Thruster"
+    },
+    {
+      "id": "WEAPON_POWER_FISTS",
+      "display_name": "Pneumo Fists"
+    },
+    {
+      "id": "WEAPON_SHOCKER_CLAWS",
+      "display_name": "Shocker Claws"
+    },
+    {
+      "id": "WEAPON_SUPER_COMPOSITE_SWORD",
+      "display_name": "Composite Sword"
+    },
+    {
+      "id": "WEAPON_KNOBSTICKS",
+      "display_name": "Orbs of pain"
+    },
+    {
+      "id": "WEAPON_GLAIVEBOW",
+      "display_name": "Cobra's Tooth"
+    },
+    {
+      "id": "WEAPON_ELECTRO_HAMMERS",
+      "display_name": "Thunder Hammers"
+    },
+    {
+      "id": "WEAPON_RIFLE",
+      "display_name": "Plasma rifle"
+    },
+    {
+      "id": "WEAPON_FIRE_BATONS",
+      "display_name": "Flame clubs"
+    },
+    {
+      "id": "WEAPON_UNKNOWN",
+      "display_name": "Unknown Weapon"
+    },
+    {
+      "id": "WEAPON_SAWBLADE",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_LYNX_CLAWS_PAID",
+      "display_name": "Lynx Claws Replica"
+    },
+    {
+      "id": "WEAPON_HERMIT_SWORDS_PAID",
+      "display_name": "HERMIT'S SWORDS"
+    },
+    {
+      "id": "WEAPON_BUTCHER_KNIVES_PAID",
+      "display_name": "Butcher's Cleavers Replica"
+    },
+    {
+      "id": "WEAPON_KUNAI",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_TRIANGLE_KNIVES",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_SPEAR",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_TWO_HANDED_SWORD",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_SENTINEL_KUSARIGAMA",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_HEAVY_HAMMER",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_CRUSHER",
+      "display_name": "Crusher"
+    },
+    {
+      "id": "WEAPON_NODACHI",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_BG_YARI",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_WAKIDZASHI",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_BG_NAGINATA",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_BG_GLAIVE",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_MERCENARY_CLAWS",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_MERCENARY_AXES",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_LYNX_CLAWS",
+      "display_name": "Lynx's Claws"
+    },
+    {
+      "id": "WEAPON_HERMIT_SWORDS",
+      "display_name": "Hermit's Swords"
+    },
+    {
+      "id": "WEAPON_BUTCHER_KNIVES",
+      "display_name": "Butcher's Cleavers"
+    },
+    {
+      "id": "WEAPON_WASP_NAGINATA",
+      "display_name": "Wasp's Naginata"
+    },
+    {
+      "id": "WEAPON_WIDOW_FANS",
+      "display_name": "Widow's Fans"
+    },
+    {
+      "id": "WEAPON_SHOGUN_KATANA",
+      "display_name": "Shogun's Katana"
+    },
+    {
+      "id": "WEAPON_TITAN_GIANT_SWORD",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_RAVANA",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_HUNGER",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_DIRECTOR_HUNGER",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_WAR_SHUANG_GOU",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_MORGANA_SCYTHE",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_ELECTRO_BATONS",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_REAL_CLAWS",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_HUNTER_CLAWS",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_MINE",
+      "display_name": ""
+    },
+    {
+      "id": "SkeletonTonfa",
+      "display_name": ""
+    },
+    {
+      "id": "BlasterBullet",
+      "display_name": ""
+    },
+    {
+      "id": "BlasterRedBullet",
+      "display_name": ""
+    },
+    {
+      "id": "SkeletonCircularSaw",
+      "display_name": ""
+    },
+    {
+      "id": "WEAPON_C2_Z2_MONK_KATAR",
+      "display_name": "Monk's Katars"
+    },
+    {
+      "id": "WEAPON_C2_Z3_SENTINEL_SPEAR",
+      "display_name": "Sentinel`s Hand"
+    },
+    {
+      "id": "WEAPON_C1_Z4_NEO_WANDERER",
+      "display_name": "Neutron Howl"
+    },
+    {
+      "id": "WEAPON_ANNIVERSARY_10TH",
+      "display_name": "Vulture's Feather"
+    },
+    {
+      "id": "WEAPON_RAID_FUNGUS_SET",
+      "display_name": "Guardian's Wrath"
+    },
+    {
+      "id": "WEAPON_RAID_VOLCANO_SET",
+      "display_name": "Phoenix Song"
+    },
+    {
+      "id": "WEAPON_RAID_KARCER_SET",
+      "display_name": "Claws of Perversity"
+    },
+    {
+      "id": "WEAPON_KNUCKLES_RAID_SUMMER_FEST_25",
+      "display_name": "Urban Predator"
+    },
+    {
+      "id": "WEAPON_SWORD_SUMMER_FEST_25",
+      "display_name": "Moon Oath"
+    },
+    {
+      "id": "WEAPON_BAT_RAID_SUMMER_FEST_26",
+      "display_name": "Imp4ct"
+    },
+    {
+      "id": "WEAPON_BRINGER_OF_OPULENCE",
+      "display_name": "Abundance Bearer"
+    },
+    {
+      "id": "WEAPON_DEATH_GOU",
+      "display_name": "Death Bearers"
+    },
+    {
+      "id": "WEAPON_DYNASTY_SWORD",
+      "display_name": "Legacy of the Dynasty"
+    }
+  ]
+}

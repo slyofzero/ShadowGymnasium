@@ -1,0 +1,741 @@
+{
+  "total": 184,
+  "items": [
+    {
+      "id": "PunchingBag",
+      "display_name": ""
+    },
+    {
+      "id": "Anniversary10ThPunchingBag",
+      "display_name": ""
+    },
+    {
+      "id": "AliveBag",
+      "display_name": ""
+    },
+    {
+      "id": "Body",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_HW16_SET",
+      "display_name": "Spider-king coat"
+    },
+    {
+      "id": "ARMOR_HW17_CLOAK",
+      "display_name": "Voodoo Vest"
+    },
+    {
+      "id": "ARMOR_WOODOO_HW20",
+      "display_name": "Grim Baron's Coat"
+    },
+    {
+      "id": "ARMOR_XMAS16_SANTA",
+      "display_name": "Winter Breath Jacket"
+    },
+    {
+      "id": "ARMOR_NY18_MANTLE",
+      "display_name": "Padded Jacket"
+    },
+    {
+      "id": "ARMOR_VAL18_HOODIE",
+      "display_name": "Game Fan`s Hoodie"
+    },
+    {
+      "id": "ARMOR_CHNY18_TRADITIONAL",
+      "display_name": "Dragon's Scale"
+    },
+    {
+      "id": "ARMOR_HW19_SET",
+      "display_name": "Grim Mantle"
+    },
+    {
+      "id": "NY20_ARMOR_SANTA",
+      "display_name": "Winter breath jacket"
+    },
+    {
+      "id": "NY20_ARMOR_MANTLE",
+      "display_name": "Padded Jacket"
+    },
+    {
+      "id": "NY21_ARMOR_CUIRASS",
+      "display_name": "Sweet Cuirass"
+    },
+    {
+      "id": "ARMOR_CHNY20_HOODIE",
+      "display_name": "Game Fan`s Hoodie"
+    },
+    {
+      "id": "ARMOR_CHNY20_TRADITIONAL",
+      "display_name": "Dragon's Scale"
+    },
+    {
+      "id": "ARMOR_CHNY21_BULL",
+      "display_name": "Armor of majesty"
+    },
+    {
+      "id": "ARMOR_VAL20_MANTLE",
+      "display_name": "Poetic Mantle"
+    },
+    {
+      "id": "ARMOR_IND21_TWILIGHT",
+      "display_name": "Unbreakable Gift of Gods"
+    },
+    {
+      "id": "ARMOR_IND21_HOODIE",
+      "display_name": "Festive Hoody"
+    },
+    {
+      "id": "ARMOR_AE21_WARRIOR",
+      "display_name": "Robe of Courage"
+    },
+    {
+      "id": "ARMOR_SUMMER21_SANTA",
+      "display_name": "Jacket of Icy Tenacity"
+    },
+    {
+      "id": "ARMOR_SUMMER21_LEGIONER",
+      "display_name": "Coastal Sunset"
+    },
+    {
+      "id": "ARMOR_C4_Z1_WARLOCK",
+      "display_name": "Evening Sunset"
+    },
+    {
+      "id": "ARMOR_BP_S1_GUARDIAN",
+      "display_name": "Deadfall"
+    },
+    {
+      "id": "ARMOR_BP_S2_SKANDA",
+      "display_name": "Heart of Kshatriya"
+    },
+    {
+      "id": "ARMOR_BP_S3_WIND_MAKER",
+      "display_name": "Shaman's Whisper"
+    },
+    {
+      "id": "ARMOR_BP_S4_SCRIPTWRITER",
+      "display_name": "Fourth Wall"
+    },
+    {
+      "id": "ARMOR_BP_S5_TIME_SHIFTER",
+      "display_name": "Biting Frost"
+    },
+    {
+      "id": "ARMOR_NY2024_VIKING_CLOTHES",
+      "display_name": "Berserk's Legacy"
+    },
+    {
+      "id": "ARMOR_8MARCH_24",
+      "display_name": "Poison Petal"
+    },
+    {
+      "id": "ARMOR_INDIA_24",
+      "display_name": "Root of Grief"
+    },
+    {
+      "id": "ARMOR_AZTEC_24",
+      "display_name": "Ancestral Pride"
+    },
+    {
+      "id": "ARMOR_HOAXEN_25",
+      "display_name": "Fate Cocoon"
+    },
+    {
+      "id": "ARMOR_REVENANT_25",
+      "display_name": "Will's Prisoner"
+    },
+    {
+      "id": "ARMOR_FUTURIST_25",
+      "display_name": "Crimson Hunter"
+    },
+    {
+      "id": "ARMOR_EGYPT_25",
+      "display_name": "Scarab's Dream"
+    },
+    {
+      "id": "ARMOR_DEPTH_OF_HOLINESS_26",
+      "display_name": "Depths of Sanctity"
+    },
+    {
+      "id": "ARMOR_BARRIER_REEF_26",
+      "display_name": "Barrier Reef"
+    },
+    {
+      "id": "ARMOR_DARK_FUGUE_26",
+      "display_name": "Dark Fugue"
+    },
+    {
+      "id": "BODY_INVISIBLE",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_KENJI",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_SHIN",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_MONKEY",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_BRICK",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_WOMAN",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_LYNX",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_BUTCHER",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_TITAN",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_SCAVENGER_1",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_SCAVENGER_2",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_SCAVENGER_4",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_SMOTHER",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_SFS_A2_HEAVY_UNCOMMON",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_PRISTESS",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_OPULENCE",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_RAVANA",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_WHISPER",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_CANDY",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_MEGALITH",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_VULCAN",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_FUNGUS",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_FISH",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_HOAXEN",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_HUNGER",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_WAR",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_FEAR",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_SON_OF_THE_SUN",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_GATEKEEPER",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_SATURN",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_FUTURE_MAY",
+      "display_name": ""
+    },
+    {
+      "id": "BODY_HUNTER",
+      "display_name": ""
+    },
+    {
+      "id": "BERSTUUK_BODY",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_HW14_WICKED_VEIL",
+      "display_name": "Wicked Veil"
+    },
+    {
+      "id": "ARMOR_HW15_WICKED_VEIL",
+      "display_name": "Mist Cloak"
+    },
+    {
+      "id": "ARMOR_XMAS14_SANTA",
+      "display_name": "Christmas Spirit"
+    },
+    {
+      "id": "ARMOR_ROBE",
+      "display_name": "Robe"
+    },
+    {
+      "id": "ARMOR_OLD_LEATHER",
+      "display_name": "Old Leather Jacket"
+    },
+    {
+      "id": "ARMOR_KENDO",
+      "display_name": "Kendo Breastplate"
+    },
+    {
+      "id": "ARMOR_SUPER_SPIKED",
+      "display_name": "Fury Carapace"
+    },
+    {
+      "id": "ARMOR_FOREIGN",
+      "display_name": "Red Doublet"
+    },
+    {
+      "id": "ARMOR_QUILTED",
+      "display_name": "Riveted Jacket"
+    },
+    {
+      "id": "ARMOR_LEATHER",
+      "display_name": "Leather Jacket"
+    },
+    {
+      "id": "ARMOR_GREEN",
+      "display_name": "Snake Harness"
+    },
+    {
+      "id": "ARMOR_XMAS15_SANTA",
+      "display_name": "Frosty Breastplace"
+    },
+    {
+      "id": "ARMOR_BARBARIAN",
+      "display_name": "Barbarian Armor"
+    },
+    {
+      "id": "ARMOR_BRONZE",
+      "display_name": "Bronze Armor"
+    },
+    {
+      "id": "ARMOR_CHAIN_ROBE",
+      "display_name": "Apprentice’s Chainmail"
+    },
+    {
+      "id": "ARMOR_RONIN",
+      "display_name": "Ronin Doublet"
+    },
+    {
+      "id": "ARMOR_SUPER_CROW",
+      "display_name": "Crow’s Bane"
+    },
+    {
+      "id": "ARMOR_SENSEI_KENDO",
+      "display_name": "Kendo Armor"
+    },
+    {
+      "id": "ARMOR_BLOOD_MASTER",
+      "display_name": "Scarlet Leather"
+    },
+    {
+      "id": "ARMOR_GUARD",
+      "display_name": "Guard's Harness"
+    },
+    {
+      "id": "ARMOR_CHAIN",
+      "display_name": "Chainmail"
+    },
+    {
+      "id": "ARMOR_CENTURION",
+      "display_name": "Centurion Mail"
+    },
+    {
+      "id": "ARMOR_IMHOTEP",
+      "display_name": "Imhotep Cuirass"
+    },
+    {
+      "id": "ARMOR_STRONG_BARBARIAN",
+      "display_name": "Sturdy Barbarian Armor"
+    },
+    {
+      "id": "ARMOR_MANTIS",
+      "display_name": "Mantis Harness"
+    },
+    {
+      "id": "ARMOR_GRAND_CHAIN",
+      "display_name": "Grand Chainmail"
+    },
+    {
+      "id": "ARMOR_SPIKE",
+      "display_name": "Spike Breastplate"
+    },
+    {
+      "id": "ARMOR_GILDED_CENTURION",
+      "display_name": "Gilded Centurion Mail"
+    },
+    {
+      "id": "ARMOR_LEGIONER",
+      "display_name": "Legionnaire Armor"
+    },
+    {
+      "id": "ARMOR_SUPER_FEATHERED",
+      "display_name": "Ravenheart"
+    },
+    {
+      "id": "ARMOR_RAVEN",
+      "display_name": "Raven Mantle"
+    },
+    {
+      "id": "ARMOR_EMERALD_BREASTPLATE",
+      "display_name": "Emerald Mail"
+    },
+    {
+      "id": "ARMOR_ASSASSIN",
+      "display_name": "Assassin's Robe"
+    },
+    {
+      "id": "ARMOR_RED_STEEL",
+      "display_name": "Red Platemail"
+    },
+    {
+      "id": "ARMOR_MOON",
+      "display_name": "Moon Shroud"
+    },
+    {
+      "id": "ARMOR_SHADOW",
+      "display_name": "Shadow Armor"
+    },
+    {
+      "id": "ARMOR_DRAGON",
+      "display_name": "Radiant Platemail"
+    },
+    {
+      "id": "ARMOR_MANTLE_OF_NIGHT",
+      "display_name": "Mantle of Night"
+    },
+    {
+      "id": "ARMOR_SUPER_CLOAK",
+      "display_name": "Sentinel Coat"
+    },
+    {
+      "id": "ARMOR_HAWK",
+      "display_name": "Hawk Mantle"
+    },
+    {
+      "id": "ARMOR_TWILIGHT",
+      "display_name": "Twilight Shroud"
+    },
+    {
+      "id": "ARMOR_BEAST_SHELL",
+      "display_name": "Beast Shell"
+    },
+    {
+      "id": "ARMOR_GILDED",
+      "display_name": "Gilded Platemail"
+    },
+    {
+      "id": "ARMOR_RED_LOTUS",
+      "display_name": "Red Lotus"
+    },
+    {
+      "id": "ARMOR_STORM_CUIRASS",
+      "display_name": "Aegis of Winds"
+    },
+    {
+      "id": "ARMOR_DARK",
+      "display_name": "Dark Cuirass"
+    },
+    {
+      "id": "ARMOR_DRAGONS_BLOOD",
+      "display_name": "Dragon Blood"
+    },
+    {
+      "id": "ARMOR_SUPER_HALO",
+      "display_name": "Hallow Aegis"
+    },
+    {
+      "id": "ARMOR_SHADOW_MASTER",
+      "display_name": "Shadow Carapace"
+    },
+    {
+      "id": "ARMOR_ROYAL_BREASTPLATE",
+      "display_name": "Heraldic Cuirass"
+    },
+    {
+      "id": "ARMOR_BLACK_BUFFALO",
+      "display_name": "Black Buffalo"
+    },
+    {
+      "id": "ARMOR_DRAGON_JAWS",
+      "display_name": "Scale Breastplate"
+    },
+    {
+      "id": "ARMOR_SUPER_SAMURAI",
+      "display_name": "O-yoroi"
+    },
+    {
+      "id": "ARMOR_SHAMAN",
+      "display_name": "Shamanic Harness"
+    },
+    {
+      "id": "ARMOR_HARBINGER_CUIRASS",
+      "display_name": "Harbinger Cuirass"
+    },
+    {
+      "id": "ARMOR_CELESTIAL",
+      "display_name": "Celestial Gown"
+    },
+    {
+      "id": "ARMOR_NECROMANCER",
+      "display_name": "Death Mark"
+    },
+    {
+      "id": "ARMOR_SUPER_BANSHEE",
+      "display_name": "Banshee's Cry"
+    },
+    {
+      "id": "ARMOR_CEREMONIAL",
+      "display_name": "Ceremonial Armor"
+    },
+    {
+      "id": "ARMOR_PATRIARCH_MANTLE",
+      "display_name": "Patriarch Mantle"
+    },
+    {
+      "id": "ARMOR_ORIENTAL_WRAPPINGS",
+      "display_name": "Oriental Wrappings"
+    },
+    {
+      "id": "ARMOR_PIT_MASTER",
+      "display_name": "Pit Master"
+    },
+    {
+      "id": "ARMOR_SUNRISE_CUIRASS",
+      "display_name": "Sunrise Cuirass"
+    },
+    {
+      "id": "ARMOR_ADAMANTINE_PLATEMAIL",
+      "display_name": "Adamantine Platemail"
+    },
+    {
+      "id": "ARMOR_VINDICATOR_MAIL",
+      "display_name": "Vindicator Mail"
+    },
+    {
+      "id": "ARMOR_SUPER_NIGHTFALL",
+      "display_name": "Nightfall Cuirass"
+    },
+    {
+      "id": "ARMOR_VIPER",
+      "display_name": "Viper Armor"
+    },
+    {
+      "id": "ARMOR_BRUTE_BREASTPLATE",
+      "display_name": "Brute Breastplate"
+    },
+    {
+      "id": "ARMOR_LUMINOSITY",
+      "display_name": "Luminosity Plate"
+    },
+    {
+      "id": "ARMOR_REDSHIFT",
+      "display_name": "Redshift"
+    },
+    {
+      "id": "ARMOR_ALLOY",
+      "display_name": "Alloy Armor"
+    },
+    {
+      "id": "ARMOR_SUPER_FUSION",
+      "display_name": "Fusion Core"
+    },
+    {
+      "id": "ARMOR_INFERNO",
+      "display_name": "Inferno Carapace"
+    },
+    {
+      "id": "ARMOR_POLYTOXINE_LORICA",
+      "display_name": "Polytoxine Lorica"
+    },
+    {
+      "id": "ARMOR_SPACE_GOWN",
+      "display_name": "Space Gown"
+    },
+    {
+      "id": "ARMOR_GALAXY_TUNIC",
+      "display_name": "Galaxy Tunic"
+    },
+    {
+      "id": "ARMOR_SUPER_MERC_SUIT",
+      "display_name": "Mercenary Vest"
+    },
+    {
+      "id": "ARMOR_XENOMORPH",
+      "display_name": "Alien Cloak"
+    },
+    {
+      "id": "ARMOR_FACELESS_TUNIC",
+      "display_name": "Faceless's Tunic"
+    },
+    {
+      "id": "ARMOR_OUTWORLD_VEST",
+      "display_name": "Outworld Vest"
+    },
+    {
+      "id": "ARMOR_HALF-LIFE",
+      "display_name": "Half-life Armor"
+    },
+    {
+      "id": "ARMOR_MEMBRANE_CUIRASS",
+      "display_name": "Membrane Cuirass"
+    },
+    {
+      "id": "ARMOR_NAVIGATORS_COAT",
+      "display_name": "Navigator's Coat"
+    },
+    {
+      "id": "ARMOR_UNKNOWN",
+      "display_name": "Unknown Armor"
+    },
+    {
+      "id": "ARMOR_WOMAN_BARBARIAN",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_WOMAN_GREEN",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_WOMAN_RONIN",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_BIG_CENTURION",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_BIG_QUILTED",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_BIG_SPIKE",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_BIG_BEAST_SHELL",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_WASP",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_HUNTRESS",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_SHOGUN",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_BIG_SHROUD",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_HYPERION",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_WOMAN_ALLOY",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_WOMAN_REDSHIFT",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_WOMAN_LUMINOSITY",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_ANCIENT",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_ZONE7_HERO1",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_REDSHIFT_BIG",
+      "display_name": ""
+    },
+    {
+      "id": "ARMOR_C2_Z2_MONK",
+      "display_name": "Monk's Robe"
+    },
+    {
+      "id": "ARMOR_C2_Z3_SENTINEL",
+      "display_name": "Sentinel`s Armor"
+    },
+    {
+      "id": "ARMOR_C1_Z4_NEO_WANDERER",
+      "display_name": "Electrostatic"
+    },
+    {
+      "id": "ARMOR_ANNIVERSARY_10TH",
+      "display_name": "Snow Blind"
+    },
+    {
+      "id": "ARMOR_RAID_FUNGUS_SET",
+      "display_name": "Mycelium Guardian"
+    },
+    {
+      "id": "ARMOR_RAID_VOLCANO_SET",
+      "display_name": "Ash Whisper "
+    },
+    {
+      "id": "ARMOR_RAID_KARCER_SET",
+      "display_name": "Lethargy"
+    },
+    {
+      "id": "ARMOR_RAID_SUMMER_FEST_25",
+      "display_name": "K3vlar"
+    }
+  ]
+}

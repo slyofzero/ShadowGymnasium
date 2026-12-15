@@ -1,0 +1,6743 @@
+[
+  {
+    "zone_id": "Punchbag",
+    "zone_name": "",
+    "battles": [
+      {
+        "battle_id": "Training",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "Punchbag",
+              "battle": "Training",
+              "fight": "1",
+              "full": "Punchbag|Training|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "Punchbag",
+              "battle": "Training",
+              "fight": "2",
+              "full": "Punchbag|Training|2"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Bosses",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "Punchbag",
+              "battle": "Bosses",
+              "fight": "1",
+              "full": "Punchbag|Bosses|1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_T",
+    "zone_name": "",
+    "battles": [
+      {
+        "battle_id": "TEST",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_T",
+              "battle": "TEST",
+              "fight": "1",
+              "full": "ZONE_T|TEST|1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_1",
+    "zone_name": "Map0.1",
+    "battles": [
+      {
+        "battle_id": "BOSS_LYNX",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX",
+              "fight": "1",
+              "full": "ZONE_1|BOSS_LYNX|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX",
+              "fight": "2",
+              "full": "ZONE_1|BOSS_LYNX|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX",
+              "fight": "3",
+              "full": "ZONE_1|BOSS_LYNX|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX",
+              "fight": "4",
+              "full": "ZONE_1|BOSS_LYNX|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX",
+              "fight": "5",
+              "full": "ZONE_1|BOSS_LYNX|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX",
+              "fight": "6",
+              "full": "ZONE_1|BOSS_LYNX|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "1",
+              "full": "ZONE_1|Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "2",
+              "full": "ZONE_1|Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "3",
+              "full": "ZONE_1|Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "4",
+              "full": "ZONE_1|Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "5",
+              "full": "ZONE_1|Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "6",
+              "full": "ZONE_1|Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "7",
+              "full": "ZONE_1|Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "8",
+              "full": "ZONE_1|Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "9",
+              "full": "ZONE_1|Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "10",
+              "full": "ZONE_1|Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "11",
+              "full": "ZONE_1|Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "12",
+              "full": "ZONE_1|Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "13",
+              "full": "ZONE_1|Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "14",
+              "full": "ZONE_1|Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "15",
+              "full": "ZONE_1|Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "16",
+              "full": "ZONE_1|Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "17",
+              "full": "ZONE_1|Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "18",
+              "full": "ZONE_1|Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "19",
+              "full": "ZONE_1|Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "20",
+              "full": "ZONE_1|Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "21",
+              "full": "ZONE_1|Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "22",
+              "full": "ZONE_1|Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "23",
+              "full": "ZONE_1|Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament",
+              "fight": "24",
+              "full": "ZONE_1|Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Survival",
+              "fight": "1",
+              "full": "ZONE_1|Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Duel",
+              "fight": "1",
+              "full": "ZONE_1|Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Stranger",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "lvl5",
+              "full": "ZONE_1|Stranger|lvl5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "2",
+              "full": "ZONE_1|Stranger|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "3",
+              "full": "ZONE_1|Stranger|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "4",
+              "full": "ZONE_1|Stranger|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "5",
+              "full": "ZONE_1|Stranger|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "6",
+              "full": "ZONE_1|Stranger|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "7",
+              "full": "ZONE_1|Stranger|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Stranger",
+              "fight": "8",
+              "full": "ZONE_1|Stranger|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Ambush1400",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "9",
+              "full": "ZONE_1|Ambush1400|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "10",
+              "full": "ZONE_1|Ambush1400|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "14",
+              "full": "ZONE_1|Ambush1400|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "15",
+              "full": "ZONE_1|Ambush1400|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "16",
+              "full": "ZONE_1|Ambush1400|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "17",
+              "full": "ZONE_1|Ambush1400|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "18",
+              "full": "ZONE_1|Ambush1400|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "19",
+              "full": "ZONE_1|Ambush1400|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "20",
+              "full": "ZONE_1|Ambush1400|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "21",
+              "full": "ZONE_1|Ambush1400|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "22",
+              "full": "ZONE_1|Ambush1400|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "23",
+              "full": "ZONE_1|Ambush1400|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "24",
+              "full": "ZONE_1|Ambush1400|24"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "26",
+              "full": "ZONE_1|Ambush1400|26"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "27",
+              "full": "ZONE_1|Ambush1400|27"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "28",
+              "full": "ZONE_1|Ambush1400|28"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "29",
+              "full": "ZONE_1|Ambush1400|29"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush1400",
+              "fight": "30",
+              "full": "ZONE_1|Ambush1400|30"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_LYNX_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_1|BOSS_LYNX_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_1|Tournament_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_1|Tournament_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_1|Tournament_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_1|Tournament_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_1|Tournament_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_1|Tournament_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_1|Tournament_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_1|Tournament_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Survival_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_1|Survival_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Duel_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_1|Duel_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_1|Tournament_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_LYNX_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_1|BOSS_LYNX_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_1|BOSS_LYNX_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_1|BOSS_LYNX_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_1|BOSS_LYNX_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_1|BOSS_LYNX_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "BOSS_LYNX_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_1|BOSS_LYNX_ECLIPSEMODE|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Ambush19110",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush19110",
+              "fight": "1",
+              "full": "ZONE_1|Ambush19110|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush19110",
+              "fight": "2",
+              "full": "ZONE_1|Ambush19110|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush19110",
+              "fight": "3",
+              "full": "ZONE_1|Ambush19110|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_1",
+              "battle": "Ambush19110",
+              "fight": "4",
+              "full": "ZONE_1|Ambush19110|4"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_2",
+    "zone_name": "Map1.2",
+    "battles": [
+      {
+        "battle_id": "BOSS_HERMIT_LOCKED",
+        "fights": []
+      },
+      {
+        "battle_id": "BOSS_HERMIT",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT",
+              "fight": "1",
+              "full": "ZONE_2|BOSS_HERMIT|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT",
+              "fight": "2",
+              "full": "ZONE_2|BOSS_HERMIT|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT",
+              "fight": "3",
+              "full": "ZONE_2|BOSS_HERMIT|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT",
+              "fight": "4",
+              "full": "ZONE_2|BOSS_HERMIT|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT",
+              "fight": "5",
+              "full": "ZONE_2|BOSS_HERMIT|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT",
+              "fight": "6",
+              "full": "ZONE_2|BOSS_HERMIT|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "1",
+              "full": "ZONE_2|Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "2",
+              "full": "ZONE_2|Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "3",
+              "full": "ZONE_2|Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "4",
+              "full": "ZONE_2|Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "5",
+              "full": "ZONE_2|Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "6",
+              "full": "ZONE_2|Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "7",
+              "full": "ZONE_2|Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "8",
+              "full": "ZONE_2|Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "9",
+              "full": "ZONE_2|Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "10",
+              "full": "ZONE_2|Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "11",
+              "full": "ZONE_2|Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "12",
+              "full": "ZONE_2|Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "13",
+              "full": "ZONE_2|Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "14",
+              "full": "ZONE_2|Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "15",
+              "full": "ZONE_2|Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "16",
+              "full": "ZONE_2|Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "17",
+              "full": "ZONE_2|Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "18",
+              "full": "ZONE_2|Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "19",
+              "full": "ZONE_2|Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "20",
+              "full": "ZONE_2|Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "21",
+              "full": "ZONE_2|Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "22",
+              "full": "ZONE_2|Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "23",
+              "full": "ZONE_2|Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament",
+              "fight": "24",
+              "full": "ZONE_2|Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "1",
+              "full": "ZONE_2|Challenge|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "2",
+              "full": "ZONE_2|Challenge|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "3",
+              "full": "ZONE_2|Challenge|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "4",
+              "full": "ZONE_2|Challenge|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "5",
+              "full": "ZONE_2|Challenge|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "6",
+              "full": "ZONE_2|Challenge|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "7",
+              "full": "ZONE_2|Challenge|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "8",
+              "full": "ZONE_2|Challenge|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "9",
+              "full": "ZONE_2|Challenge|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "10",
+              "full": "ZONE_2|Challenge|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "11",
+              "full": "ZONE_2|Challenge|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "12",
+              "full": "ZONE_2|Challenge|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "13",
+              "full": "ZONE_2|Challenge|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "14",
+              "full": "ZONE_2|Challenge|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "15",
+              "full": "ZONE_2|Challenge|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "16",
+              "full": "ZONE_2|Challenge|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "17",
+              "full": "ZONE_2|Challenge|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "18",
+              "full": "ZONE_2|Challenge|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "19",
+              "full": "ZONE_2|Challenge|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "20",
+              "full": "ZONE_2|Challenge|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "21",
+              "full": "ZONE_2|Challenge|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "22",
+              "full": "ZONE_2|Challenge|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "23",
+              "full": "ZONE_2|Challenge|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge",
+              "fight": "24",
+              "full": "ZONE_2|Challenge|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Survival",
+              "fight": "1",
+              "full": "ZONE_2|Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Duel",
+              "fight": "1",
+              "full": "ZONE_2|Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Stranger",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Stranger",
+              "fight": "lvl8",
+              "full": "ZONE_2|Stranger|lvl8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Stranger",
+              "fight": "lvl9",
+              "full": "ZONE_2|Stranger|lvl9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Stranger",
+              "fight": "lvl10",
+              "full": "ZONE_2|Stranger|lvl10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Stranger",
+              "fight": "lvl11",
+              "full": "ZONE_2|Stranger|lvl11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Stranger",
+              "fight": "lvl12",
+              "full": "ZONE_2|Stranger|lvl12"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_HERMIT_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_2|BOSS_HERMIT_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_2|Tournament_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_2|Tournament_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_2|Tournament_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_2|Tournament_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_2|Tournament_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_2|Tournament_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_2|Tournament_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_2|Tournament_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_2|Challenge_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_2|Challenge_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_2|Challenge_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_2|Challenge_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_2|Challenge_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_2|Challenge_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_2|Challenge_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_2|Challenge_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Survival_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_2|Survival_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Duel_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_2|Duel_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_2|Tournament_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_2|Challenge_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_HERMIT_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_2|BOSS_HERMIT_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_2|BOSS_HERMIT_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_2|BOSS_HERMIT_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_2|BOSS_HERMIT_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_2|BOSS_HERMIT_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_2",
+              "battle": "BOSS_HERMIT_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_2|BOSS_HERMIT_ECLIPSEMODE|6"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_3",
+    "zone_name": "Map1.3",
+    "battles": [
+      {
+        "battle_id": "BOSS_BUTCHER_LOCKED",
+        "fights": []
+      },
+      {
+        "battle_id": "BOSS_BUTCHER",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER",
+              "fight": "1",
+              "full": "ZONE_3|BOSS_BUTCHER|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER",
+              "fight": "2",
+              "full": "ZONE_3|BOSS_BUTCHER|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER",
+              "fight": "3",
+              "full": "ZONE_3|BOSS_BUTCHER|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER",
+              "fight": "4",
+              "full": "ZONE_3|BOSS_BUTCHER|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER",
+              "fight": "5",
+              "full": "ZONE_3|BOSS_BUTCHER|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER",
+              "fight": "6",
+              "full": "ZONE_3|BOSS_BUTCHER|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "1",
+              "full": "ZONE_3|Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "2",
+              "full": "ZONE_3|Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "3",
+              "full": "ZONE_3|Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "4",
+              "full": "ZONE_3|Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "5",
+              "full": "ZONE_3|Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "6",
+              "full": "ZONE_3|Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "7",
+              "full": "ZONE_3|Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "8",
+              "full": "ZONE_3|Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "9",
+              "full": "ZONE_3|Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "10",
+              "full": "ZONE_3|Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "11",
+              "full": "ZONE_3|Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "12",
+              "full": "ZONE_3|Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "13",
+              "full": "ZONE_3|Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "14",
+              "full": "ZONE_3|Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "15",
+              "full": "ZONE_3|Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "16",
+              "full": "ZONE_3|Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "17",
+              "full": "ZONE_3|Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "18",
+              "full": "ZONE_3|Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "19",
+              "full": "ZONE_3|Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "20",
+              "full": "ZONE_3|Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "21",
+              "full": "ZONE_3|Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "22",
+              "full": "ZONE_3|Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "23",
+              "full": "ZONE_3|Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament",
+              "fight": "24",
+              "full": "ZONE_3|Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "1",
+              "full": "ZONE_3|Challenge|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "2",
+              "full": "ZONE_3|Challenge|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "3",
+              "full": "ZONE_3|Challenge|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "4",
+              "full": "ZONE_3|Challenge|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "5",
+              "full": "ZONE_3|Challenge|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "6",
+              "full": "ZONE_3|Challenge|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "7",
+              "full": "ZONE_3|Challenge|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "8",
+              "full": "ZONE_3|Challenge|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "9",
+              "full": "ZONE_3|Challenge|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "10",
+              "full": "ZONE_3|Challenge|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "11",
+              "full": "ZONE_3|Challenge|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "12",
+              "full": "ZONE_3|Challenge|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "13",
+              "full": "ZONE_3|Challenge|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "14",
+              "full": "ZONE_3|Challenge|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "15",
+              "full": "ZONE_3|Challenge|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "16",
+              "full": "ZONE_3|Challenge|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "17",
+              "full": "ZONE_3|Challenge|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "18",
+              "full": "ZONE_3|Challenge|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "19",
+              "full": "ZONE_3|Challenge|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "20",
+              "full": "ZONE_3|Challenge|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "21",
+              "full": "ZONE_3|Challenge|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "22",
+              "full": "ZONE_3|Challenge|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "23",
+              "full": "ZONE_3|Challenge|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge",
+              "fight": "24",
+              "full": "ZONE_3|Challenge|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Survival",
+              "fight": "1",
+              "full": "ZONE_3|Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Duel",
+              "fight": "1",
+              "full": "ZONE_3|Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Stranger",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Stranger",
+              "fight": "lvl14",
+              "full": "ZONE_3|Stranger|lvl14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Stranger",
+              "fight": "lvl15",
+              "full": "ZONE_3|Stranger|lvl15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Stranger",
+              "fight": "lvl16",
+              "full": "ZONE_3|Stranger|lvl16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Stranger",
+              "fight": "lvl17",
+              "full": "ZONE_3|Stranger|lvl17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Stranger",
+              "fight": "lvl18",
+              "full": "ZONE_3|Stranger|lvl18"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_BUTCHER_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_3|BOSS_BUTCHER_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_3|Tournament_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_3|Tournament_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_3|Tournament_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_3|Tournament_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_3|Tournament_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_3|Tournament_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_3|Tournament_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_3|Tournament_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_3|Challenge_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_3|Challenge_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_3|Challenge_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_3|Challenge_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_3|Challenge_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_3|Challenge_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_3|Challenge_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_3|Challenge_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Survival_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_3|Survival_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Duel_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_3|Duel_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_3|Tournament_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_3|Challenge_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_BUTCHER_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_3",
+              "battle": "BOSS_BUTCHER_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_3|BOSS_BUTCHER_ECLIPSEMODE|6"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_4",
+    "zone_name": "Map2.4",
+    "battles": [
+      {
+        "battle_id": "BOSS_WASP_LOCKED",
+        "fights": []
+      },
+      {
+        "battle_id": "BOSS_WASP",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP",
+              "fight": "1",
+              "full": "ZONE_4|BOSS_WASP|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP",
+              "fight": "2",
+              "full": "ZONE_4|BOSS_WASP|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP",
+              "fight": "3",
+              "full": "ZONE_4|BOSS_WASP|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP",
+              "fight": "4",
+              "full": "ZONE_4|BOSS_WASP|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP",
+              "fight": "5",
+              "full": "ZONE_4|BOSS_WASP|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP",
+              "fight": "6",
+              "full": "ZONE_4|BOSS_WASP|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "1",
+              "full": "ZONE_4|Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "2",
+              "full": "ZONE_4|Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "3",
+              "full": "ZONE_4|Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "4",
+              "full": "ZONE_4|Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "5",
+              "full": "ZONE_4|Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "6",
+              "full": "ZONE_4|Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "7",
+              "full": "ZONE_4|Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "8",
+              "full": "ZONE_4|Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "9",
+              "full": "ZONE_4|Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "10",
+              "full": "ZONE_4|Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "11",
+              "full": "ZONE_4|Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "12",
+              "full": "ZONE_4|Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "13",
+              "full": "ZONE_4|Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "14",
+              "full": "ZONE_4|Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "15",
+              "full": "ZONE_4|Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "16",
+              "full": "ZONE_4|Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "17",
+              "full": "ZONE_4|Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "18",
+              "full": "ZONE_4|Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "19",
+              "full": "ZONE_4|Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "20",
+              "full": "ZONE_4|Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "21",
+              "full": "ZONE_4|Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "22",
+              "full": "ZONE_4|Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "23",
+              "full": "ZONE_4|Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament",
+              "fight": "24",
+              "full": "ZONE_4|Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "1",
+              "full": "ZONE_4|Challenge|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "2",
+              "full": "ZONE_4|Challenge|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "3",
+              "full": "ZONE_4|Challenge|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "4",
+              "full": "ZONE_4|Challenge|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "5",
+              "full": "ZONE_4|Challenge|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "6",
+              "full": "ZONE_4|Challenge|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "7",
+              "full": "ZONE_4|Challenge|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "8",
+              "full": "ZONE_4|Challenge|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "9",
+              "full": "ZONE_4|Challenge|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "10",
+              "full": "ZONE_4|Challenge|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "11",
+              "full": "ZONE_4|Challenge|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "12",
+              "full": "ZONE_4|Challenge|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "13",
+              "full": "ZONE_4|Challenge|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "14",
+              "full": "ZONE_4|Challenge|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "15",
+              "full": "ZONE_4|Challenge|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "16",
+              "full": "ZONE_4|Challenge|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "17",
+              "full": "ZONE_4|Challenge|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "18",
+              "full": "ZONE_4|Challenge|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "19",
+              "full": "ZONE_4|Challenge|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "20",
+              "full": "ZONE_4|Challenge|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "21",
+              "full": "ZONE_4|Challenge|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "22",
+              "full": "ZONE_4|Challenge|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "23",
+              "full": "ZONE_4|Challenge|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge",
+              "fight": "24",
+              "full": "ZONE_4|Challenge|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Survival",
+              "fight": "1",
+              "full": "ZONE_4|Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Duel",
+              "fight": "1",
+              "full": "ZONE_4|Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Stranger",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Stranger",
+              "fight": "lvl20",
+              "full": "ZONE_4|Stranger|lvl20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Stranger",
+              "fight": "lvl21",
+              "full": "ZONE_4|Stranger|lvl21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Stranger",
+              "fight": "lvl22",
+              "full": "ZONE_4|Stranger|lvl22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Stranger",
+              "fight": "lvl23",
+              "full": "ZONE_4|Stranger|lvl23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Stranger",
+              "fight": "lvl24",
+              "full": "ZONE_4|Stranger|lvl24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_WASP_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_4|BOSS_WASP_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_4|Tournament_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_4|Tournament_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_4|Tournament_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_4|Tournament_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_4|Tournament_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_4|Tournament_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_4|Tournament_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_4|Tournament_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_4|Challenge_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_4|Challenge_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_4|Challenge_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_4|Challenge_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_4|Challenge_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_4|Challenge_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_4|Challenge_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_4|Challenge_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Survival_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_4|Survival_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Duel_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_4|Duel_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_4|Tournament_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_4|Challenge_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_WASP_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_4|BOSS_WASP_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_4|BOSS_WASP_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_4|BOSS_WASP_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_4|BOSS_WASP_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_4|BOSS_WASP_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_4",
+              "battle": "BOSS_WASP_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_4|BOSS_WASP_ECLIPSEMODE|6"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_5",
+    "zone_name": "Map2.5",
+    "battles": [
+      {
+        "battle_id": "BOSS_HUNTRESS_LOCKED",
+        "fights": []
+      },
+      {
+        "battle_id": "BOSS_HUNTRESS",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS",
+              "fight": "1",
+              "full": "ZONE_5|BOSS_HUNTRESS|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS",
+              "fight": "2",
+              "full": "ZONE_5|BOSS_HUNTRESS|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS",
+              "fight": "3",
+              "full": "ZONE_5|BOSS_HUNTRESS|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS",
+              "fight": "4",
+              "full": "ZONE_5|BOSS_HUNTRESS|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS",
+              "fight": "5",
+              "full": "ZONE_5|BOSS_HUNTRESS|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS",
+              "fight": "6",
+              "full": "ZONE_5|BOSS_HUNTRESS|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "1",
+              "full": "ZONE_5|Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "2",
+              "full": "ZONE_5|Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "3",
+              "full": "ZONE_5|Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "4",
+              "full": "ZONE_5|Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "5",
+              "full": "ZONE_5|Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "6",
+              "full": "ZONE_5|Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "7",
+              "full": "ZONE_5|Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "8",
+              "full": "ZONE_5|Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "9",
+              "full": "ZONE_5|Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "10",
+              "full": "ZONE_5|Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "11",
+              "full": "ZONE_5|Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "12",
+              "full": "ZONE_5|Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "13",
+              "full": "ZONE_5|Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "14",
+              "full": "ZONE_5|Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "15",
+              "full": "ZONE_5|Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "16",
+              "full": "ZONE_5|Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "17",
+              "full": "ZONE_5|Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "18",
+              "full": "ZONE_5|Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "19",
+              "full": "ZONE_5|Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "20",
+              "full": "ZONE_5|Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "21",
+              "full": "ZONE_5|Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "22",
+              "full": "ZONE_5|Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "23",
+              "full": "ZONE_5|Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament",
+              "fight": "24",
+              "full": "ZONE_5|Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "1",
+              "full": "ZONE_5|Challenge|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "2",
+              "full": "ZONE_5|Challenge|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "3",
+              "full": "ZONE_5|Challenge|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "4",
+              "full": "ZONE_5|Challenge|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "5",
+              "full": "ZONE_5|Challenge|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "6",
+              "full": "ZONE_5|Challenge|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "7",
+              "full": "ZONE_5|Challenge|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "8",
+              "full": "ZONE_5|Challenge|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "9",
+              "full": "ZONE_5|Challenge|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "10",
+              "full": "ZONE_5|Challenge|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "11",
+              "full": "ZONE_5|Challenge|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "12",
+              "full": "ZONE_5|Challenge|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "13",
+              "full": "ZONE_5|Challenge|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "14",
+              "full": "ZONE_5|Challenge|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "15",
+              "full": "ZONE_5|Challenge|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "16",
+              "full": "ZONE_5|Challenge|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "17",
+              "full": "ZONE_5|Challenge|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "18",
+              "full": "ZONE_5|Challenge|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "19",
+              "full": "ZONE_5|Challenge|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "20",
+              "full": "ZONE_5|Challenge|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "21",
+              "full": "ZONE_5|Challenge|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "22",
+              "full": "ZONE_5|Challenge|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "23",
+              "full": "ZONE_5|Challenge|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge",
+              "fight": "24",
+              "full": "ZONE_5|Challenge|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Survival",
+              "fight": "1",
+              "full": "ZONE_5|Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Duel",
+              "fight": "1",
+              "full": "ZONE_5|Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Stranger",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Stranger",
+              "fight": "lvl26",
+              "full": "ZONE_5|Stranger|lvl26"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Stranger",
+              "fight": "lvl27",
+              "full": "ZONE_5|Stranger|lvl27"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Stranger",
+              "fight": "lvl28",
+              "full": "ZONE_5|Stranger|lvl28"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Stranger",
+              "fight": "lvl29",
+              "full": "ZONE_5|Stranger|lvl29"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Stranger",
+              "fight": "lvl30",
+              "full": "ZONE_5|Stranger|lvl30"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_HUNTRESS_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_5|BOSS_HUNTRESS_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_5|Tournament_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_5|Tournament_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_5|Tournament_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_5|Tournament_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_5|Tournament_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_5|Tournament_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_5|Tournament_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_5|Tournament_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_5|Challenge_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_5|Challenge_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_5|Challenge_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_5|Challenge_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_5|Challenge_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_5|Challenge_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_5|Challenge_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_5|Challenge_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Survival_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_5|Survival_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Duel_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_5|Duel_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_5|Tournament_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_5|Challenge_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_HUNTRESS_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_5|BOSS_HUNTRESS_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_5|BOSS_HUNTRESS_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_5|BOSS_HUNTRESS_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_5|BOSS_HUNTRESS_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_5|BOSS_HUNTRESS_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_5",
+              "battle": "BOSS_HUNTRESS_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_5|BOSS_HUNTRESS_ECLIPSEMODE|6"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_6",
+    "zone_name": "Map2.6",
+    "battles": [
+      {
+        "battle_id": "BOSS_SAMURAI_LOCKED",
+        "fights": []
+      },
+      {
+        "battle_id": "BOSS_SAMURAI",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI",
+              "fight": "1",
+              "full": "ZONE_6|BOSS_SAMURAI|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI",
+              "fight": "2",
+              "full": "ZONE_6|BOSS_SAMURAI|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI",
+              "fight": "3",
+              "full": "ZONE_6|BOSS_SAMURAI|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI",
+              "fight": "4",
+              "full": "ZONE_6|BOSS_SAMURAI|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI",
+              "fight": "5",
+              "full": "ZONE_6|BOSS_SAMURAI|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI",
+              "fight": "6",
+              "full": "ZONE_6|BOSS_SAMURAI|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "FINAL_BATTLE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "FINAL_BATTLE",
+              "fight": "1",
+              "full": "ZONE_6|FINAL_BATTLE|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "1",
+              "full": "ZONE_6|Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "2",
+              "full": "ZONE_6|Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "3",
+              "full": "ZONE_6|Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "4",
+              "full": "ZONE_6|Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "5",
+              "full": "ZONE_6|Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "6",
+              "full": "ZONE_6|Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "7",
+              "full": "ZONE_6|Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "8",
+              "full": "ZONE_6|Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "9",
+              "full": "ZONE_6|Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "10",
+              "full": "ZONE_6|Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "11",
+              "full": "ZONE_6|Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "12",
+              "full": "ZONE_6|Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "13",
+              "full": "ZONE_6|Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "14",
+              "full": "ZONE_6|Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "15",
+              "full": "ZONE_6|Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "16",
+              "full": "ZONE_6|Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "17",
+              "full": "ZONE_6|Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "18",
+              "full": "ZONE_6|Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "19",
+              "full": "ZONE_6|Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "20",
+              "full": "ZONE_6|Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "21",
+              "full": "ZONE_6|Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "22",
+              "full": "ZONE_6|Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "23",
+              "full": "ZONE_6|Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament",
+              "fight": "24",
+              "full": "ZONE_6|Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "1",
+              "full": "ZONE_6|Challenge|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "2",
+              "full": "ZONE_6|Challenge|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "3",
+              "full": "ZONE_6|Challenge|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "4",
+              "full": "ZONE_6|Challenge|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "5",
+              "full": "ZONE_6|Challenge|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "6",
+              "full": "ZONE_6|Challenge|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "7",
+              "full": "ZONE_6|Challenge|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "8",
+              "full": "ZONE_6|Challenge|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "9",
+              "full": "ZONE_6|Challenge|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "10",
+              "full": "ZONE_6|Challenge|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "11",
+              "full": "ZONE_6|Challenge|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "12",
+              "full": "ZONE_6|Challenge|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "13",
+              "full": "ZONE_6|Challenge|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "14",
+              "full": "ZONE_6|Challenge|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "15",
+              "full": "ZONE_6|Challenge|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "16",
+              "full": "ZONE_6|Challenge|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "17",
+              "full": "ZONE_6|Challenge|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "18",
+              "full": "ZONE_6|Challenge|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "19",
+              "full": "ZONE_6|Challenge|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "20",
+              "full": "ZONE_6|Challenge|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "21",
+              "full": "ZONE_6|Challenge|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "22",
+              "full": "ZONE_6|Challenge|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "23",
+              "full": "ZONE_6|Challenge|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge",
+              "fight": "24",
+              "full": "ZONE_6|Challenge|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Survival",
+              "fight": "1",
+              "full": "ZONE_6|Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Duel",
+              "fight": "1",
+              "full": "ZONE_6|Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Stranger",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger",
+              "fight": "lvl32",
+              "full": "ZONE_6|Stranger|lvl32"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger",
+              "fight": "lvl33",
+              "full": "ZONE_6|Stranger|lvl33"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger",
+              "fight": "lvl34",
+              "full": "ZONE_6|Stranger|lvl34"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger",
+              "fight": "lvl35",
+              "full": "ZONE_6|Stranger|lvl35"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger",
+              "fight": "lvl36",
+              "full": "ZONE_6|Stranger|lvl36"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "QuestBattle",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "QuestBattle",
+              "fight": "1",
+              "full": "ZONE_6|QuestBattle|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_SAMURAI_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_6|BOSS_SAMURAI_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_6|Tournament_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_6|Tournament_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_6|Tournament_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_6|Tournament_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_6|Tournament_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_6|Tournament_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_6|Tournament_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_6|Tournament_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_6|Challenge_INTERMISSION|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "2",
+              "full": "ZONE_6|Challenge_INTERMISSION|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "3",
+              "full": "ZONE_6|Challenge_INTERMISSION|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "4",
+              "full": "ZONE_6|Challenge_INTERMISSION|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "5",
+              "full": "ZONE_6|Challenge_INTERMISSION|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "6",
+              "full": "ZONE_6|Challenge_INTERMISSION|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "7",
+              "full": "ZONE_6|Challenge_INTERMISSION|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_INTERMISSION",
+              "fight": "8",
+              "full": "ZONE_6|Challenge_INTERMISSION|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Survival_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_6|Survival_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Duel_INTERMISSION",
+              "fight": "1",
+              "full": "ZONE_6|Duel_INTERMISSION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Stranger_INTERMISSION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger_INTERMISSION",
+              "fight": "lvl39",
+              "full": "ZONE_6|Stranger_INTERMISSION|lvl39"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger_INTERMISSION",
+              "fight": "lvl40",
+              "full": "ZONE_6|Stranger_INTERMISSION|lvl40"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger_INTERMISSION",
+              "fight": "lvl41",
+              "full": "ZONE_6|Stranger_INTERMISSION|lvl41"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger_INTERMISSION",
+              "fight": "lvl42",
+              "full": "ZONE_6|Stranger_INTERMISSION|lvl42"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Stranger_INTERMISSION",
+              "fight": "lvl43",
+              "full": "ZONE_6|Stranger_INTERMISSION|lvl43"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_6|Tournament_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_6|Challenge_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_SAMURAI_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_6|BOSS_SAMURAI_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_6|BOSS_SAMURAI_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_6|BOSS_SAMURAI_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_6|BOSS_SAMURAI_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_6|BOSS_SAMURAI_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "BOSS_SAMURAI_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_6|BOSS_SAMURAI_ECLIPSEMODE|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "FINAL_BATTLE_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_6",
+              "battle": "FINAL_BATTLE_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_6|FINAL_BATTLE_ECLIPSEMODE|1"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_id": "ZONE_7",
+    "zone_name": "Map3.7",
+    "battles": [
+      {
+        "battle_id": "Ambush1950",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Ambush1950",
+              "fight": "1",
+              "full": "ZONE_7|Ambush1950|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "BOSS_TITAN_LOCKED",
+        "fights": []
+      },
+      {
+        "battle_id": "BOSS_TITAN",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "BOSS_TITAN",
+              "fight": "1",
+              "full": "ZONE_7|BOSS_TITAN|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "BOSS_TITAN",
+              "fight": "2",
+              "full": "ZONE_7|BOSS_TITAN|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "BOSS_TITAN",
+              "fight": "3",
+              "full": "ZONE_7|BOSS_TITAN|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "BOSS_TITAN",
+              "fight": "4",
+              "full": "ZONE_7|BOSS_TITAN|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "BOSS_TITAN",
+              "fight": "5",
+              "full": "ZONE_7|BOSS_TITAN|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "BOSS_TITAN",
+              "fight": "6",
+              "full": "ZONE_7|BOSS_TITAN|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "MINIBOSS_SHROUD",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "MINIBOSS_SHROUD",
+              "fight": "1",
+              "full": "ZONE_7|MINIBOSS_SHROUD|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "1",
+              "full": "ZONE_7|Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "2",
+              "full": "ZONE_7|Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "3",
+              "full": "ZONE_7|Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "4",
+              "full": "ZONE_7|Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "5",
+              "full": "ZONE_7|Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "6",
+              "full": "ZONE_7|Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "7",
+              "full": "ZONE_7|Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "8",
+              "full": "ZONE_7|Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "9",
+              "full": "ZONE_7|Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "10",
+              "full": "ZONE_7|Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "11",
+              "full": "ZONE_7|Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "12",
+              "full": "ZONE_7|Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "13",
+              "full": "ZONE_7|Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "14",
+              "full": "ZONE_7|Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "15",
+              "full": "ZONE_7|Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "16",
+              "full": "ZONE_7|Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "17",
+              "full": "ZONE_7|Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "18",
+              "full": "ZONE_7|Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "19",
+              "full": "ZONE_7|Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "20",
+              "full": "ZONE_7|Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "21",
+              "full": "ZONE_7|Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "22",
+              "full": "ZONE_7|Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "23",
+              "full": "ZONE_7|Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament",
+              "fight": "24",
+              "full": "ZONE_7|Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "MINIBOSS_CYPHER",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "MINIBOSS_CYPHER",
+              "fight": "1",
+              "full": "ZONE_7|MINIBOSS_CYPHER|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Survival",
+              "fight": "1",
+              "full": "ZONE_7|Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Survival2",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Survival2",
+              "fight": "1",
+              "full": "ZONE_7|Survival2|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "MINIBOSS_HYPERION",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "MINIBOSS_HYPERION",
+              "fight": "1",
+              "full": "ZONE_7|MINIBOSS_HYPERION|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "CLIFFHANGER_STONE_FOREST",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "CLIFFHANGER_STONE_FOREST",
+              "fight": "1",
+              "full": "ZONE_7|CLIFFHANGER_STONE_FOREST|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "1",
+              "full": "ZONE_7|Challenge|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "2",
+              "full": "ZONE_7|Challenge|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "3",
+              "full": "ZONE_7|Challenge|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "4",
+              "full": "ZONE_7|Challenge|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "5",
+              "full": "ZONE_7|Challenge|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "6",
+              "full": "ZONE_7|Challenge|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "7",
+              "full": "ZONE_7|Challenge|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "8",
+              "full": "ZONE_7|Challenge|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "9",
+              "full": "ZONE_7|Challenge|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "10",
+              "full": "ZONE_7|Challenge|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "11",
+              "full": "ZONE_7|Challenge|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "12",
+              "full": "ZONE_7|Challenge|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "13",
+              "full": "ZONE_7|Challenge|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "14",
+              "full": "ZONE_7|Challenge|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "15",
+              "full": "ZONE_7|Challenge|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge",
+              "fight": "16",
+              "full": "ZONE_7|Challenge|16"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge1_1",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "1",
+              "full": "ZONE_7|Challenge1_1|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "2",
+              "full": "ZONE_7|Challenge1_1|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "3",
+              "full": "ZONE_7|Challenge1_1|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "4",
+              "full": "ZONE_7|Challenge1_1|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "5",
+              "full": "ZONE_7|Challenge1_1|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "6",
+              "full": "ZONE_7|Challenge1_1|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "7",
+              "full": "ZONE_7|Challenge1_1|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge1_1",
+              "fight": "8",
+              "full": "ZONE_7|Challenge1_1|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Duel",
+              "fight": "1",
+              "full": "ZONE_7|Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "MINIBOSS_ANCIENT",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "MINIBOSS_ANCIENT",
+              "fight": "1",
+              "full": "ZONE_7|MINIBOSS_ANCIENT|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament2",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "1",
+              "full": "ZONE_7|Tournament2|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "2",
+              "full": "ZONE_7|Tournament2|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "3",
+              "full": "ZONE_7|Tournament2|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "4",
+              "full": "ZONE_7|Tournament2|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "5",
+              "full": "ZONE_7|Tournament2|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "6",
+              "full": "ZONE_7|Tournament2|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "7",
+              "full": "ZONE_7|Tournament2|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament2",
+              "fight": "8",
+              "full": "ZONE_7|Tournament2|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "MINIBOSS_SHROUD2",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "MINIBOSS_SHROUD2",
+              "fight": "1",
+              "full": "ZONE_7|MINIBOSS_SHROUD2|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_Challenge",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "1",
+              "full": "ZONE_7|C3_Challenge|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "2",
+              "full": "ZONE_7|C3_Challenge|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "3",
+              "full": "ZONE_7|C3_Challenge|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "4",
+              "full": "ZONE_7|C3_Challenge|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "5",
+              "full": "ZONE_7|C3_Challenge|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "6",
+              "full": "ZONE_7|C3_Challenge|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "7",
+              "full": "ZONE_7|C3_Challenge|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "8",
+              "full": "ZONE_7|C3_Challenge|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "9",
+              "full": "ZONE_7|C3_Challenge|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "10",
+              "full": "ZONE_7|C3_Challenge|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "11",
+              "full": "ZONE_7|C3_Challenge|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "12",
+              "full": "ZONE_7|C3_Challenge|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "13",
+              "full": "ZONE_7|C3_Challenge|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "14",
+              "full": "ZONE_7|C3_Challenge|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "15",
+              "full": "ZONE_7|C3_Challenge|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "16",
+              "full": "ZONE_7|C3_Challenge|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "17",
+              "full": "ZONE_7|C3_Challenge|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "18",
+              "full": "ZONE_7|C3_Challenge|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "19",
+              "full": "ZONE_7|C3_Challenge|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "20",
+              "full": "ZONE_7|C3_Challenge|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "21",
+              "full": "ZONE_7|C3_Challenge|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "22",
+              "full": "ZONE_7|C3_Challenge|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "23",
+              "full": "ZONE_7|C3_Challenge|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Challenge",
+              "fight": "24",
+              "full": "ZONE_7|C3_Challenge|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_BOSS_TITAN",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN",
+              "fight": "1",
+              "full": "ZONE_7|C3_BOSS_TITAN|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN",
+              "fight": "2",
+              "full": "ZONE_7|C3_BOSS_TITAN|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN",
+              "fight": "3",
+              "full": "ZONE_7|C3_BOSS_TITAN|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN",
+              "fight": "4",
+              "full": "ZONE_7|C3_BOSS_TITAN|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN",
+              "fight": "5",
+              "full": "ZONE_7|C3_BOSS_TITAN|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN",
+              "fight": "6",
+              "full": "ZONE_7|C3_BOSS_TITAN|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_BOSS_TITAN_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_BOSS_TITAN_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_7|C3_BOSS_TITAN_ECLIPSEMODE|6"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_Tournament",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "1",
+              "full": "ZONE_7|C3_Tournament|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "2",
+              "full": "ZONE_7|C3_Tournament|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "3",
+              "full": "ZONE_7|C3_Tournament|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "4",
+              "full": "ZONE_7|C3_Tournament|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "5",
+              "full": "ZONE_7|C3_Tournament|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "6",
+              "full": "ZONE_7|C3_Tournament|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "7",
+              "full": "ZONE_7|C3_Tournament|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "8",
+              "full": "ZONE_7|C3_Tournament|8"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "9",
+              "full": "ZONE_7|C3_Tournament|9"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "10",
+              "full": "ZONE_7|C3_Tournament|10"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "11",
+              "full": "ZONE_7|C3_Tournament|11"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "12",
+              "full": "ZONE_7|C3_Tournament|12"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "13",
+              "full": "ZONE_7|C3_Tournament|13"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "14",
+              "full": "ZONE_7|C3_Tournament|14"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "15",
+              "full": "ZONE_7|C3_Tournament|15"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "16",
+              "full": "ZONE_7|C3_Tournament|16"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "17",
+              "full": "ZONE_7|C3_Tournament|17"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "18",
+              "full": "ZONE_7|C3_Tournament|18"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "19",
+              "full": "ZONE_7|C3_Tournament|19"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "20",
+              "full": "ZONE_7|C3_Tournament|20"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "21",
+              "full": "ZONE_7|C3_Tournament|21"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "22",
+              "full": "ZONE_7|C3_Tournament|22"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "23",
+              "full": "ZONE_7|C3_Tournament|23"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Tournament",
+              "fight": "24",
+              "full": "ZONE_7|C3_Tournament|24"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_FightWithMay",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_FightWithMay",
+              "fight": "1",
+              "full": "ZONE_7|C3_FightWithMay|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_FightWithMay_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_FightWithMay_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_7|C3_FightWithMay_ECLIPSEMODE|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_Duel",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Duel",
+              "fight": "1",
+              "full": "ZONE_7|C3_Duel|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "C3_Survival",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "C3_Survival",
+              "fight": "1",
+              "full": "ZONE_7|C3_Survival|1"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Tournament_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Tournament_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_7|Tournament_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      },
+      {
+        "battle_id": "Challenge_ECLIPSEMODE",
+        "fights": [
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "1",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|1"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "2",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|2"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "3",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|3"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "4",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|4"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "5",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|5"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "6",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|6"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "7",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|7"
+            }
+          },
+          {
+            "fight_ids": {
+              "zone": "ZONE_7",
+              "battle": "Challenge_ECLIPSEMODE",
+              "fight": "8",
+              "full": "ZONE_7|Challenge_ECLIPSEMODE|8"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

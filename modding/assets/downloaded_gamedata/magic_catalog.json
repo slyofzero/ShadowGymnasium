@@ -1,0 +1,325 @@
+{
+  "total": 80,
+  "items": [
+    {
+      "id": "NoMagic",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_HW17_VOODOO",
+      "display_name": "Dark Blood Magic"
+    },
+    {
+      "id": "MAGIC_XMAS16_ICEBALL",
+      "display_name": "Shard of Eternal Ice"
+    },
+    {
+      "id": "MAGIC_NY18_SNOWBALL",
+      "display_name": "Sugar Flash"
+    },
+    {
+      "id": "NY20_MAGIC_ICEBALL",
+      "display_name": "Shard of eternal ice"
+    },
+    {
+      "id": "NY20_MAGIC_SNOWBALL",
+      "display_name": "Sugar Flash"
+    },
+    {
+      "id": "NY21_MAGIC_SNOW_CLOUD",
+      "display_name": "Prisoned Blizzard"
+    },
+    {
+      "id": "MAGIC_AE21_SPIRIT_PILLAR",
+      "display_name": "Spirits' Wrath"
+    },
+    {
+      "id": "MAGIC_C4_Z1_WARLOCK_DARK_WAVE",
+      "display_name": "Sloe Thorn"
+    },
+    {
+      "id": "MAGIC_BP_S1_GUARDIAN",
+      "display_name": "Death Grip"
+    },
+    {
+      "id": "MAGIC_CHNY22_WATERBALL",
+      "display_name": "Tamer of the Elements"
+    },
+    {
+      "id": "MAGIC_BP_S2_SKANDA",
+      "display_name": "Kundalini"
+    },
+    {
+      "id": "MAGIC_BP_S3_WIND_MAKER",
+      "display_name": "Eye of the Storm"
+    },
+    {
+      "id": "MAGIC_BP_S4_SCRIPTWRITER",
+      "display_name": "Smoke and mirrors"
+    },
+    {
+      "id": "MAGIC_BP_S5_TIME_SHIFTER",
+      "display_name": "Continuum"
+    },
+    {
+      "id": "MAGIC_CYBER_DRAGON_RAY",
+      "display_name": "Isotope Reactor"
+    },
+    {
+      "id": "MAGIC_NY2024_AMULET",
+      "display_name": "Cold Fusion"
+    },
+    {
+      "id": "MAGIC_CNY2024",
+      "display_name": "Star's Breath"
+    },
+    {
+      "id": "MAGIC_8MARCH_24",
+      "display_name": "Shivering Earth"
+    },
+    {
+      "id": "MAGIC_INDIA_24",
+      "display_name": "Highest Measure"
+    },
+    {
+      "id": "MAGIC_AZTEC_24",
+      "display_name": "Redemptive Gift"
+    },
+    {
+      "id": "MAGIC_NEW_YEAR_25",
+      "display_name": "Martyr's Sacrifice"
+    },
+    {
+      "id": "MAGIC_FOREST_DEMON_25",
+      "display_name": "Requiem"
+    },
+    {
+      "id": "MAGIC_FUTURIST_25",
+      "display_name": "Plasma Cutter"
+    },
+    {
+      "id": "MAGIC_ENERGY_BALL_PINK_25",
+      "display_name": "Thorn Dome"
+    },
+    {
+      "id": "MAGIC_GAZEOFTHEVOID_25",
+      "display_name": "Gaze of the Void"
+    },
+    {
+      "id": "MAGIC_BOMB_SEED_OF_CREATION_25",
+      "display_name": "Seed of Creation"
+    },
+    {
+      "id": "MAGIC_SONG_OF_THE_TIDE_25",
+      "display_name": "Song of the Tide"
+    },
+    {
+      "id": "MAGIC_GENTLE_STORM_26",
+      "display_name": "Tender Tempest"
+    },
+    {
+      "id": "MAGIC_GIANTS_WRATH_26",
+      "display_name": "Giant's Wrath"
+    },
+    {
+      "id": "MAGIC_STACCATO_26",
+      "display_name": "Staccato"
+    },
+    {
+      "id": "MAGIC_CARDS_HW_24",
+      "display_name": "Major Arcana"
+    },
+    {
+      "id": "MAGIC_WAR_WHIRL",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_FEAR_RAY",
+      "display_name": ""
+    },
+    {
+      "id": "SMALL_COLLISION_BOX",
+      "display_name": ""
+    },
+    {
+      "id": "ABILITY_SPORE",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_FIRE_BALL",
+      "display_name": "Fire Ball"
+    },
+    {
+      "id": "MAGIC_ENERGY_BALL",
+      "display_name": "Energy Ball"
+    },
+    {
+      "id": "TENEBRIS_MAGIC",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_BOMB",
+      "display_name": "Dark Blast"
+    },
+    {
+      "id": "MAGIC_MASS_BOMB",
+      "display_name": "Dark Implosion"
+    },
+    {
+      "id": "MAGIC_LIGHTNING_ARROW",
+      "display_name": "Lightning Arrow"
+    },
+    {
+      "id": "MAGIC_FIRE_PILLAR",
+      "display_name": "Fire Pillar"
+    },
+    {
+      "id": "MAGIC_WATER_BALL",
+      "display_name": "Water Ball"
+    },
+    {
+      "id": "MAGIC_ASTEROID",
+      "display_name": "Asteroid"
+    },
+    {
+      "id": "MAGIC_WAVE",
+      "display_name": "Force Wave"
+    },
+    {
+      "id": "MAGIC_FIRE_SPLASH",
+      "display_name": "Fire Splash"
+    },
+    {
+      "id": "MAGIC_DEATH_RAY",
+      "display_name": "Force Ray"
+    },
+    {
+      "id": "MAGIC_ACID_CLOUD",
+      "display_name": "Toxic Cloud"
+    },
+    {
+      "id": "MAGIC_FIRE_AURA",
+      "display_name": "Wrath of Flame"
+    },
+    {
+      "id": "MAGIC_SAWMILL",
+      "display_name": "Torturer's Rage"
+    },
+    {
+      "id": "MAGIC_UNKNOWN",
+      "display_name": "Unknown Power"
+    },
+    {
+      "id": "MAGIC_MIND_THROW",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_BUTCHER_EARTHQUAKE",
+      "display_name": ""
+    },
+    {
+      "id": "POWER_FISTS_EARTHQAKE",
+      "display_name": ""
+    },
+    {
+      "id": "RULE_EARTHQUAKE",
+      "display_name": ""
+    },
+    {
+      "id": "LIGHTNING",
+      "display_name": ""
+    },
+    {
+      "id": "BOMB",
+      "display_name": ""
+    },
+    {
+      "id": "ENERGY_PILLAR",
+      "display_name": ""
+    },
+    {
+      "id": "HERMIT_STORM",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_ICE_BALL",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_ARCANE_BALL",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_PROJECTILE",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_ICE_PINS",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_DARK_WAVE",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_RAT_WAVE",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_VERTICAL_TRIGGER",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_HUNGER_CLAWS",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_HIT_BOX",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_C2_Z2_MONK_ROOT_STUN",
+      "display_name": "Monk's Amulet"
+    },
+    {
+      "id": "MAGIC_C2_Z3_SENTINEL_DRAGON",
+      "display_name": "Sentinel`s Spirit"
+    },
+    {
+      "id": "MAGIC_C1_Z4_NEO_WANDERER",
+      "display_name": "Quantum Leap"
+    },
+    {
+      "id": "MAGIC_ANNIVERSARY_10TH",
+      "display_name": "Inmate's Shackles"
+    },
+    {
+      "id": "MAGIC_RAID_FUNGUS_SET",
+      "display_name": "Spores of Discord"
+    },
+    {
+      "id": "MAGIC_RAID_VOLCANO_SET",
+      "display_name": "Roaring Caldera"
+    },
+    {
+      "id": "MAGIC_KARCER_HUNGER_SET",
+      "display_name": "Mandibula"
+    },
+    {
+      "id": "MAGIC_DEATH_DARK_WAVE",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_EARTHQUAKE",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_HEAVY_JUMP",
+      "display_name": ""
+    },
+    {
+      "id": "MAGIC_GREEN_DRAGON_RAY",
+      "display_name": "Jade Judgement"
+    }
+  ]
+}

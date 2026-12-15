@@ -1,0 +1,894 @@
+{
+  "Fists": {
+    "weapon_type": "Fists",
+    "model": ""
+  },
+  "WEAPON_XMAS14_CANES": {
+    "weapon_type": "ShuangGou",
+    "model": "mdl_weapon_xmas14_canes"
+  },
+  "WEAPON_HW14_BROOM": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_hw14_broom"
+  },
+  "WEAPON_HW15_BROOM": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_hw14_broom"
+  },
+  "WEAPON_STARTER_PACK_TONFA": {
+    "weapon_type": "Tonfa",
+    "model": "mdl_weapon_starter_pack_tonfa"
+  },
+  "WEAPON_NUNCHAKU": {
+    "weapon_type": "Nunchaku",
+    "model": "mdl_weapon_nunchaku"
+  },
+  "WEAPON_XMAS15_CANES": {
+    "weapon_type": "ShuangGou",
+    "model": "mdl_weapon_xmas14_canes"
+  },
+  "WEAPON_1_HW16_SET": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_hw16_scythe"
+  },
+  "WEAPON_2_HW16_SET": {
+    "weapon_type": "Sickles",
+    "model": "mdl_weapon_hw16_sickles"
+  },
+  "WEAPON_HW17_DAGGERS": {
+    "weapon_type": "Daggers",
+    "model": "mdl_weapon_HW17_daggers"
+  },
+  "WEAPON_HW17_STAFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_HW17_staff"
+  },
+  "WEAPON_XMAS16_CANDY": {
+    "weapon_type": "Machete",
+    "model": "mdl_weapon_xmas14_canes"
+  },
+  "WEAPON_XMAS16_GLAIVE": {
+    "weapon_type": "Glaive",
+    "model": "mdl_weapon_xmas16_glaive"
+  },
+  "WEAPON_NY18_AXES": {
+    "weapon_type": "Axes",
+    "model": "mdl_weapon_ny18_axes"
+  },
+  "WEAPON_NY18_MACE": {
+    "weapon_type": "TwoHandedBlunt",
+    "model": "mdl_weapon_ny18_mace"
+  },
+  "WEAPON_VAL18_PANDA": {
+    "weapon_type": "Katars",
+    "model": "mdl_weapon_val18_panda"
+  },
+  "WEAPON_CHNY18_STAFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_chny18_staff"
+  },
+  "WEAPON_1_HW19_SET": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_hw16_scythe"
+  },
+  "WEAPON_2_HW19_SET": {
+    "weapon_type": "Sickles",
+    "model": "mdl_weapon_hw16_sickles"
+  },
+  "NY20_WEAPON_CANDY": {
+    "weapon_type": "Machete",
+    "model": "mdl_weapon_xmas14_canes"
+  },
+  "NY20_WEAPON_GLAIVE": {
+    "weapon_type": "Glaive",
+    "model": "mdl_weapon_xmas16_glaive"
+  },
+  "NY20_WEAPON_AXES": {
+    "weapon_type": "Axes",
+    "model": "mdl_weapon_ny18_axes"
+  },
+  "NY20_WEAPON_MACE": {
+    "weapon_type": "TwoHandedBlunt",
+    "model": "mdl_weapon_ny18_mace"
+  },
+  "NY21_WEAPON_ICEKNUCKLES": {
+    "weapon_type": "Knuckles",
+    "model": "mdl_weapon_super_knuckles"
+  },
+  "WEAPON_CHNY20_PANDA": {
+    "weapon_type": "Katars",
+    "model": "mdl_weapon_val18_panda"
+  },
+  "WEAPON_CHNY20_STAFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_chny18_staff"
+  },
+  "WEAPON_CHNY21_FAN": {
+    "weapon_type": "Fans",
+    "model": "mdl_weapon_fans"
+  },
+  "WEAPON_CHNY21_JIAN": {
+    "weapon_type": "HermitSwords",
+    "model": "mdl_weapon_hermit_swords"
+  },
+  "WEAPON_VAL20_SAI": {
+    "weapon_type": "Sai",
+    "model": "mdl_weapon_val17_sai"
+  },
+  "WEAPON_VAL20_TRIDENT": {
+    "weapon_type": "Trident",
+    "model": "mdl_weapon_val17_trident"
+  },
+  "WEAPON_VAL20_FANS": {
+    "weapon_type": "Fans",
+    "model": "mdl_weapon_val17_fans"
+  },
+  "WEAPON_IND21_KERIS": {
+    "weapon_type": "Keris",
+    "model": "mdl_weapon_keris"
+  },
+  "WEAPON_IND21_GLAIVEBOW": {
+    "weapon_type": "Glaivebow",
+    "model": "mdl_weapon_glaivebow"
+  },
+  "WEAPON_AE21_SPEAR": {
+    "weapon_type": "Spear",
+    "model": "mdl_weapon_spear"
+  },
+  "WEAPON_SUMMER21_TRIDENT": {
+    "weapon_type": "Trident",
+    "model": "mdl_weapon_trident"
+  },
+  "WEAPON_SUMMER21_SWORD": {
+    "weapon_type": "NinjaSword",
+    "model": "mdl_weapon_ninja_sword"
+  },
+  "WEAPON_C4_Z1_WARLOCK_STAFF": {
+    "weapon_type": "WandererStaff",
+    "model": "mdl_weapon_wanderer_staff"
+  },
+  "WEAPON_BP_S1_GUARDIAN": {
+    "weapon_type": "Claws",
+    "model": "mdl_weapon_claws"
+  },
+  "WEAPON_CHNY22_SPEAR": {
+    "weapon_type": "Spear",
+    "model": "mdl_WEAPON_C2_Z3_SENTINEL_SPEAR"
+  },
+  "WEAPON_BP_S2_SKANDA": {
+    "weapon_type": "TwoHandedBlunt",
+    "model": "mdl_weapon_indian_mace"
+  },
+  "WEAPON_MINI_EVENT_PERNACH": {
+    "weapon_type": "Batons",
+    "model": "mdl_weapon_im_morningstars"
+  },
+  "WEAPON_MINI_EVENT_STUFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_super_staff"
+  },
+  "WEAPON_MINI_EVENT_KNIFE": {
+    "weapon_type": "Knives",
+    "model": "mdl_weapon_z6_knives"
+  },
+  "WEAPON_BP_S3_WIND_MAKER": {
+    "weapon_type": "ChineseSabers",
+    "model": "mdl_weapon_super_sabers"
+  },
+  "WEAPON_BP_S4_SCRIPTWRITER": {
+    "weapon_type": "TwoHandedBlunt",
+    "model": "mdl_weapon_mouthpiece"
+  },
+  "WEAPON_BP_S5_TIME_SHIFTER": {
+    "weapon_type": "Keris",
+    "model": "mdl_weapon_time_blades"
+  },
+  "WEAPON_RAIDSTARTER_SUPER_SABERS": {
+    "weapon_type": "ChineseSabers",
+    "model": "mdl_weapon_super_sabers"
+  },
+  "WEAPON_SWORD_NY23_PAID_OFFER": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_sword_with_hole"
+  },
+  "WEAPON_SHADOW_DAISHO": {
+    "weapon_type": "ShogunKatana",
+    "model": "mdl_10y_anniversary_Katana"
+  },
+  "WEAPON_CYBER_DRAGON_KUSARIGAMA": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_cyber_dradon_kusarigama"
+  },
+  "WEAPON_NY2024_MUSKET": {
+    "weapon_type": "Musket",
+    "model": "mdl_weapon_musket"
+  },
+  "WEAPON_CNY2024": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_im_staff"
+  },
+  "WEAPON_8MARCH_24": {
+    "weapon_type": "Fans",
+    "model": "mdl_weapon_super_fans"
+  },
+  "WEAPON_INDIA_24": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_india24_scythe"
+  },
+  "WEAPON_SCYTHE_FALL_24": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_scythe_fall_24"
+  },
+  "WEAPON_SICKLE_FALL_24": {
+    "weapon_type": "Sickles",
+    "model": "mdl_weapon_sickle_fall_24"
+  },
+  "WEAPON_SCYTHE_FALL_26": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_scythe_fall_24"
+  },
+  "WEAPON_SICKLE_FALL_26": {
+    "weapon_type": "Sickles",
+    "model": "mdl_weapon_sickle_fall_24"
+  },
+  "WEAPON_DAGGERS_HW_24": {
+    "weapon_type": "Daggers",
+    "model": "mdl_weapon_hw24"
+  },
+  "WEAPON_AZTEC_24": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_aztec_24"
+  },
+  "WEAPON_NEW_YEAR_25": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_revenant_sword"
+  },
+  "WEAPON_FOREST_DEMON_25": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_forest_demon"
+  },
+  "WEAPON_KUSARIGAMA_STRIKING_FALKON_25": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_kusarigamaOffer12"
+  },
+  "WEAPON_FUTURIST_25": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_futurist"
+  },
+  "WEAPON_GLAIVE_25": {
+    "weapon_type": "Glaive",
+    "model": "mdl_weapon_glaive_god_eater"
+  },
+  "WEAPON_RITUAL_25": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_katana_ritual"
+  },
+  "WEAPON_NUNCHAKU_DANCEOFSTATIC_25": {
+    "weapon_type": "Nunchaku",
+    "model": "mdl_weapon_nunchaku_danceofstatic"
+  },
+  "WEAPON_KUSARIGAMA_SILENT_MOON_25": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_kusarigama_silent_moon"
+  },
+  "WEAPON_ORDERS_OATH_25": {
+    "weapon_type": "Claws",
+    "model": "mdl_weapon_claws_orders"
+  },
+  "WEAPON_SEERS_STAFF_25": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_seersstaff"
+  },
+  "WEAPON_KNUCKLES_SPARKS_OF_PROMETHEUS_25": {
+    "weapon_type": "PowerFistsPrometheus",
+    "model": "mdl_weapon_sparksofprometheus"
+  },
+  "WEAPON_NAGINATA_GIFT_25": {
+    "weapon_type": "Naginata",
+    "model": "mdl_weapon_naginata"
+  },
+  "WEAPON_SWORD_SHADOW_LORD_25": {
+    "weapon_type": "CompositeSword",
+    "model": "mdl_weapon_shadow_lord_sword"
+  },
+  "WEAPON_SWORD_OLD_KING_25": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_old_king_sword"
+  },
+  "WEAPON_KATANA_FLAVOR_OF_DEMISE_25": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_katana"
+  },
+  "WEAPON_KUSARIGAMA_CLAW_OF_WISDOM_26": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_kusarigama_claw_of_wisdom"
+  },
+  "WEAPON_BLADES_OF_FAITH_26": {
+    "weapon_type": "Sickles",
+    "model": "mdl_weapon_blades_of_faith"
+  },
+  "WEAPON_HEART_OF_LILY_26": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_heart_of_lily"
+  },
+  "WEAPON_DIESEL_SCREAM_26": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_diesel_scream_staff"
+  },
+  "WEAPON_JASPER_SUNSET_26": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_jasper_sunset_scythe"
+  },
+  "WEAPON_DRAGONS_GIFT_26": {
+    "weapon_type": "Knives",
+    "model": "mdl_daggers_dragons_gift"
+  },
+  "WEAPON_SONG_OF_INEVITABILITY_26": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_song_of_inevitability"
+  },
+  "WEAPON_DANCE_OF_DRAGONS_26": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_dance_of_dragons"
+  },
+  "WEAPON_KNIVES": {
+    "weapon_type": "Knives",
+    "model": "mdl_weapon_knives"
+  },
+  "WEAPON_KNUCKLES": {
+    "weapon_type": "Knuckles",
+    "model": "mdl_weapon_knuckles"
+  },
+  "WEAPON_SAI": {
+    "weapon_type": "Sai",
+    "model": "mdl_weapon_sai"
+  },
+  "WEAPON_STEEL_BATONS": {
+    "weapon_type": "Batons",
+    "model": "mdl_weapon_batons"
+  },
+  "WEAPON_NINJA_SWORD": {
+    "weapon_type": "NinjaSword",
+    "model": "mdl_weapon_ninja_sword"
+  },
+  "WEAPON_MACHETE": {
+    "weapon_type": "Machete",
+    "model": "mdl_weapon_machete"
+  },
+  "WEAPON_DAGGERS": {
+    "weapon_type": "Knives",
+    "model": "mdl_weapon_daggers"
+  },
+  "WEAPON_SUPER_KUSARIGAMA": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_super_kusarigama"
+  },
+  "WEAPON_NAGINATA": {
+    "weapon_type": "Naginata",
+    "model": "mdl_weapon_naginata"
+  },
+  "WEAPON_CRESCENT_KNIVES": {
+    "weapon_type": "CrescentKnives",
+    "model": "mdl_weapon_crescent_knives"
+  },
+  "WEAPON_TONFA": {
+    "weapon_type": "Tonfa",
+    "model": "mdl_weapon_tonfa"
+  },
+  "WEAPON_SUPER_HAMMERS": {
+    "weapon_type": "BattleHammers",
+    "model": "mdl_weapon_super_hammers"
+  },
+  "WEAPON_STAFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_staff"
+  },
+  "WEAPON_KERIS": {
+    "weapon_type": "Keris",
+    "model": "mdl_weapon_keris"
+  },
+  "WEAPON_SUPER_AXES": {
+    "weapon_type": "Axes",
+    "model": "mdl_weapon_super_axes"
+  },
+  "WEAPON_SWORDS": {
+    "weapon_type": "Swords",
+    "model": "mdl_weapon_swords"
+  },
+  "WEAPON_SHUANG_GOU": {
+    "weapon_type": "ShuangGou",
+    "model": "mdl_weapon_shuang_gou"
+  },
+  "WEAPON_STEEL_NUNCHAKU": {
+    "weapon_type": "Nunchaku",
+    "model": "mdl_weapon_nunchaku"
+  },
+  "WEAPON_SUPER_SPEAR": {
+    "weapon_type": "Spear",
+    "model": "mdl_weapon_super_spear"
+  },
+  "WEAPON_HW14_SCYTHE": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_hw14_scythe"
+  },
+  "WEAPON_HW15_SCYTHE": {
+    "weapon_type": "Scythe",
+    "model": "mdl_weapon_hw14_scythe"
+  },
+  "WEAPON_KATANA": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_katana"
+  },
+  "WEAPON_STILETTOS": {
+    "weapon_type": "Sai",
+    "model": "mdl_weapon_stilettos"
+  },
+  "WEAPON_HEAVY_STAFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_heavy_staff"
+  },
+  "WEAPON_AXES": {
+    "weapon_type": "Axes",
+    "model": "mdl_weapon_axes"
+  },
+  "WEAPON_BIG_SWORDS": {
+    "weapon_type": "BigSwords",
+    "model": "mdl_weapon_big_swords"
+  },
+  "WEAPON_STEEL_CLAWS": {
+    "weapon_type": "SteelClaws",
+    "model": "mdl_weapon_steel_claws"
+  },
+  "WEAPON_SUPER_BIG_SWORD": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_super_dadao"
+  },
+  "WEAPON_CHINESE_SABERS": {
+    "weapon_type": "ChineseSabers",
+    "model": "mdl_weapon_chinese_sabers"
+  },
+  "WEAPON_YARI": {
+    "weapon_type": "Spear",
+    "model": "mdl_weapon_yari"
+  },
+  "WEAPON_SUPER_GLAIVE": {
+    "weapon_type": "SilverGlaive",
+    "model": "mdl_weapon_super_glaive"
+  },
+  "WEAPON_WANDERER_STAFF": {
+    "weapon_type": "WandererStaff",
+    "model": "mdl_weapon_wanderer_staff"
+  },
+  "WEAPON_BUTTERFLY_SWORDS": {
+    "weapon_type": "Knives",
+    "model": "mdl_weapon_butterfly_swords"
+  },
+  "WEAPON_LABRYS_AXES": {
+    "weapon_type": "Axes",
+    "model": "mdl_weapon_labrys_axes"
+  },
+  "WEAPON_GOLDEN_KATANA": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_golden_katana"
+  },
+  "WEAPON_SUPER_KHOPESH": {
+    "weapon_type": "BigSwords",
+    "model": "mdl_weapon_super_khopesh"
+  },
+  "WEAPON_MACES": {
+    "weapon_type": "Batons",
+    "model": "mdl_weapon_maces"
+  },
+  "WEAPON_TWO_HANDED_CUDGEL": {
+    "weapon_type": "Cudgel",
+    "model": "mdl_weapon_two_handed_cudgel"
+  },
+  "WEAPON_GLAIVE": {
+    "weapon_type": "Glaive",
+    "model": "mdl_weapon_glaive"
+  },
+  "WEAPON_KUSARIGAMA": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_kusarigama"
+  },
+  "WEAPON_SUPER_KNUCKLES": {
+    "weapon_type": "Knuckles",
+    "model": "mdl_weapon_super_knuckles"
+  },
+  "WEAPON_HEAVY_KUSARIGAMA": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_heavy_kusarigama"
+  },
+  "WEAPON_SICKLES": {
+    "weapon_type": "Sickles",
+    "model": "mdl_weapon_sickles"
+  },
+  "WEAPON_MOON_SABERS": {
+    "weapon_type": "Swords",
+    "model": "mdl_weapon_moon_sabers"
+  },
+  "WEAPON_TWO_HANDED_MACE": {
+    "weapon_type": "TwoHandedBlunt",
+    "model": "mdl_weapon_two_handed_mace"
+  },
+  "WEAPON_SUPER_STAFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_super_staff"
+  },
+  "WEAPON_MAGARI_YARI": {
+    "weapon_type": "MagariYari",
+    "model": "mdl_weapon_magari_yari"
+  },
+  "WEAPON_SILVER_GLAIVE": {
+    "weapon_type": "SilverGlaive",
+    "model": "mdl_weapon_silver_glaive"
+  },
+  "WEAPON_DADAO": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_two_hand_sword"
+  },
+  "WEAPON_BATTLE_HAMMERS": {
+    "weapon_type": "BattleHammers",
+    "model": "mdl_weapon_battle_hammers"
+  },
+  "WEAPON_SUPER_SAI": {
+    "weapon_type": "Sai",
+    "model": "mdl_weapon_super_sai"
+  },
+  "WEAPON_DADAO_JANISSARY": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_dadao_janissary"
+  },
+  "WEAPON_NORTHERN_HAMMER": {
+    "weapon_type": "TwoHandedBlunt",
+    "model": "mdl_weapon_northern_hammer"
+  },
+  "WEAPON_SILVER_SPEAR": {
+    "weapon_type": "Spear",
+    "model": "mdl_weapon_silver_spear"
+  },
+  "WEAPON_INDIAN_KATAR": {
+    "weapon_type": "Katars",
+    "model": "mdl_weapon_indian_katar"
+  },
+  "WEAPON_Z6_NUNCHAKU": {
+    "weapon_type": "Nunchaku",
+    "model": "mdl_weapon_z6_nunchaku"
+  },
+  "WEAPON_Z6_KNIVES": {
+    "weapon_type": "Knives",
+    "model": "mdl_weapon_z6_knives"
+  },
+  "WEAPON_TRIDENT": {
+    "weapon_type": "Trident",
+    "model": "mdl_weapon_trident"
+  },
+  "WEAPON_SHARP_TONFA": {
+    "weapon_type": "Tonfa",
+    "model": "mdl_weapon_sharp_tonfa"
+  },
+  "WEAPON_CEREMONIAL_SHUANG_GOU": {
+    "weapon_type": "ShuangGou",
+    "model": "mdl_weapon_ceremonial_shuang_gou"
+  },
+  "WEAPON_SUPER_SABERS": {
+    "weapon_type": "ChineseSabers",
+    "model": "mdl_weapon_super_sabers"
+  },
+  "WEAPON_SUPER_DAISHO": {
+    "weapon_type": "ShogunKatana",
+    "model": "mdl_weapon_katana"
+  },
+  "WEAPON_STRANGER_KNUCKLES": {
+    "weapon_type": "Knuckles",
+    "model": "mdl_weapon_im_knuckles"
+  },
+  "WEAPON_MORNING_STARS": {
+    "weapon_type": "Batons",
+    "model": "mdl_weapon_im_morningstars"
+  },
+  "WEAPON_SUPER_LEECHES": {
+    "weapon_type": "Tonfa",
+    "model": "mdl_weapon_super_tonfa"
+  },
+  "WEAPON_ELEGANT_STAFF": {
+    "weapon_type": "Staff",
+    "model": "mdl_weapon_im_staff"
+  },
+  "WEAPON_BARBED_GLAIVE": {
+    "weapon_type": "Glaive",
+    "model": "mdl_weapon_im_glaive"
+  },
+  "WEAPON_SUPER_DRAGON_TEETH": {
+    "weapon_type": "Machete",
+    "model": "mdl_weapon_super_machete"
+  },
+  "WEAPON_KUKRIS": {
+    "weapon_type": "Swords",
+    "model": "mdl_weapon_im_swords"
+  },
+  "WEAPON_FLAYER_CLAWS": {
+    "weapon_type": "SteelClaws",
+    "model": "mdl_weapon_im_claws"
+  },
+  "WEAPON_QUENCHED_SAI": {
+    "weapon_type": "Sai",
+    "model": "mdl_weapon_im_sai"
+  },
+  "WEAPON_KEEN_KATANA": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_keen_katana"
+  },
+  "WEAPON_SUPER_FANS": {
+    "weapon_type": "Fans",
+    "model": "mdl_weapon_super_fans"
+  },
+  "WEAPON_TEC_KNIVES": {
+    "weapon_type": "Daggers",
+    "model": "mdl_weapon_tec_knives"
+  },
+  "WEAPON_COMPOSITE_SCYTHE": {
+    "weapon_type": "CompositeScythe",
+    "model": "mdl_weapon_composite_scythe"
+  },
+  "WEAPON_SECTIONAL_SCYTHE": {
+    "weapon_type": "DoubleScythe",
+    "model": "mdl_weapon_sectional_scythe"
+  },
+  "WEAPON_TEC_GLAIVE": {
+    "weapon_type": "SilverGlaive",
+    "model": "mdl_weapon_tec_glaive"
+  },
+  "WEAPON_TONFA_GUNS": {
+    "weapon_type": "TonfaGuns",
+    "model": "mdl_weapon_tonfa_guns"
+  },
+  "WEAPON_COMPOSITE_STAFF": {
+    "weapon_type": "CompositeStaff",
+    "model": "mdl_weapon_composite_staff"
+  },
+  "WEAPON_COMPOSITE_SPEAR": {
+    "weapon_type": "CompositeSpear",
+    "model": "mdl_weapon_composite_spear"
+  },
+  "WEAPON_POWER_FISTS": {
+    "weapon_type": "PowerFists",
+    "model": "mdl_weapon_power_fists"
+  },
+  "WEAPON_SHOCKER_CLAWS": {
+    "weapon_type": "ShockerClaws",
+    "model": "mdl_weapon_shocker_claws"
+  },
+  "WEAPON_SUPER_COMPOSITE_SWORD": {
+    "weapon_type": "CompositeSword",
+    "model": "mdl_weapon_super_composite_sword"
+  },
+  "WEAPON_KNOBSTICKS": {
+    "weapon_type": "Knobsticks",
+    "model": "mdl_weapon_knobsticks"
+  },
+  "WEAPON_GLAIVEBOW": {
+    "weapon_type": "Glaivebow",
+    "model": "mdl_weapon_glaivebow"
+  },
+  "WEAPON_ELECTRO_HAMMERS": {
+    "weapon_type": "ElectroHammers",
+    "model": "mdl_weapon_electro_hammers"
+  },
+  "WEAPON_RIFLE": {
+    "weapon_type": "Rifle",
+    "model": "mdl_weapon_rifle"
+  },
+  "WEAPON_FIRE_BATONS": {
+    "weapon_type": "FireBatons",
+    "model": "mdl_weapon_fire_batons"
+  },
+  "WEAPON_UNKNOWN": {
+    "weapon_type": "",
+    "model": ""
+  },
+  "WEAPON_SAWBLADE": {
+    "weapon_type": "OneHandedSawblade",
+    "model": "mdl_weapon_sawblade"
+  },
+  "WEAPON_LYNX_CLAWS_PAID": {
+    "weapon_type": "Claws",
+    "model": "mdl_weapon_claws"
+  },
+  "WEAPON_HERMIT_SWORDS_PAID": {
+    "weapon_type": "HermitSwords",
+    "model": "mdl_weapon_hermit_swords"
+  },
+  "WEAPON_BUTCHER_KNIVES_PAID": {
+    "weapon_type": "ButcherKnives",
+    "model": "mdl_weapon_butcher_knives"
+  },
+  "WEAPON_KUNAI": {
+    "weapon_type": "Knives",
+    "model": "mdl_weapon_kunai"
+  },
+  "WEAPON_TRIANGLE_KNIVES": {
+    "weapon_type": "Knives",
+    "model": "mdl_weapon_triangle_knives"
+  },
+  "WEAPON_SPEAR": {
+    "weapon_type": "Spear",
+    "model": "mdl_weapon_spear"
+  },
+  "WEAPON_TWO_HANDED_SWORD": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_two_hand_sword"
+  },
+  "WEAPON_SENTINEL_KUSARIGAMA": {
+    "weapon_type": "Kusarigama",
+    "model": "mdl_weapon_sentinel_kusarigama"
+  },
+  "WEAPON_HEAVY_HAMMER": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_heavy_hammer"
+  },
+  "WEAPON_CRUSHER": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_crusher"
+  },
+  "WEAPON_NODACHI": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_z6_bg_katana"
+  },
+  "WEAPON_BG_YARI": {
+    "weapon_type": "Spear",
+    "model": "mdl_weapon_z6_bg_yari"
+  },
+  "WEAPON_WAKIDZASHI": {
+    "weapon_type": "Wakidzashi",
+    "model": "mdl_weapon_z6_bg_wakidzashi"
+  },
+  "WEAPON_BG_NAGINATA": {
+    "weapon_type": "Naginata",
+    "model": "mdl_weapon_z6_bg_naginata"
+  },
+  "WEAPON_BG_GLAIVE": {
+    "weapon_type": "SilverGlaive",
+    "model": "mdl_weapon_z6_bg_glaive"
+  },
+  "WEAPON_MERCENARY_CLAWS": {
+    "weapon_type": "Claws",
+    "model": "mdl_weapon_mercenary_claws"
+  },
+  "WEAPON_MERCENARY_AXES": {
+    "weapon_type": "Axes",
+    "model": "mdl_weapon_mercenary_axes"
+  },
+  "WEAPON_LYNX_CLAWS": {
+    "weapon_type": "Claws",
+    "model": "mdl_weapon_claws"
+  },
+  "WEAPON_HERMIT_SWORDS": {
+    "weapon_type": "HermitSwords",
+    "model": "mdl_weapon_hermit_swords"
+  },
+  "WEAPON_BUTCHER_KNIVES": {
+    "weapon_type": "ButcherKnives",
+    "model": "mdl_weapon_butcher_knives"
+  },
+  "WEAPON_WASP_NAGINATA": {
+    "weapon_type": "Naginata",
+    "model": "mdl_weapon_naginata"
+  },
+  "WEAPON_WIDOW_FANS": {
+    "weapon_type": "Fans",
+    "model": "mdl_weapon_fans"
+  },
+  "WEAPON_SHOGUN_KATANA": {
+    "weapon_type": "ShogunKatana",
+    "model": "mdl_weapon_katana"
+  },
+  "WEAPON_TITAN_GIANT_SWORD": {
+    "weapon_type": "TitanGiantSword",
+    "model": "mdl_weapon_giant_sword"
+  },
+  "WEAPON_RAVANA": {
+    "weapon_type": "Katars",
+    "model": "mdl_weapon_ravana"
+  },
+  "WEAPON_HUNGER": {
+    "weapon_type": "DoubleScythe",
+    "model": "mdl_weapon_hunger"
+  },
+  "WEAPON_DIRECTOR_HUNGER": {
+    "weapon_type": "Sickles",
+    "model": "mdl_weapon_hunger"
+  },
+  "WEAPON_WAR_SHUANG_GOU": {
+    "weapon_type": "ShuangGou",
+    "model": "mdl_weapon_war"
+  },
+  "WEAPON_MORGANA_SCYTHE": {
+    "weapon_type": "DoubleScythe",
+    "model": "mdl_weapon_hunger"
+  },
+  "WEAPON_ELECTRO_BATONS": {
+    "weapon_type": "FireBatons",
+    "model": "mdl_weapom_electro_batons"
+  },
+  "WEAPON_REAL_CLAWS": {
+    "weapon_type": "SteelClaws",
+    "model": "mdl_weapon_real_claws"
+  },
+  "WEAPON_HUNTER_CLAWS": {
+    "weapon_type": "HunterClaws",
+    "model": "mdl_hunter_claw"
+  },
+  "MAGIC_MINE": {
+    "weapon_type": "Mine",
+    "model": "mdl_mine"
+  },
+  "SkeletonTonfa": {
+    "weapon_type": "",
+    "model": ""
+  },
+  "BlasterBullet": {
+    "weapon_type": "",
+    "model": ""
+  },
+  "BlasterRedBullet": {
+    "weapon_type": "",
+    "model": ""
+  },
+  "SkeletonCircularSaw": {
+    "weapon_type": "",
+    "model": ""
+  },
+  "WEAPON_C2_Z2_MONK_KATAR": {
+    "weapon_type": "MonkKatars",
+    "model": "mdl_WEAPON_C2_Z2_MONK_KATAR"
+  },
+  "WEAPON_C2_Z3_SENTINEL_SPEAR": {
+    "weapon_type": "Spear",
+    "model": "mdl_WEAPON_C2_Z3_SENTINEL_SPEAR"
+  },
+  "WEAPON_C1_Z4_NEO_WANDERER": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_c1_z4_sword"
+  },
+  "WEAPON_ANNIVERSARY_10TH": {
+    "weapon_type": "TwoHanded",
+    "model": "mdl_weapon_anniversary_10th"
+  },
+  "WEAPON_RAID_FUNGUS_SET": {
+    "weapon_type": "Batons",
+    "model": "mdl_weapon_fungus_set24"
+  },
+  "WEAPON_RAID_VOLCANO_SET": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_sword_volcano_set24"
+  },
+  "WEAPON_RAID_KARCER_SET": {
+    "weapon_type": "Claws",
+    "model": "mdl_weapon_claws_karcer"
+  },
+  "WEAPON_KNUCKLES_RAID_SUMMER_FEST_25": {
+    "weapon_type": "Knuckles",
+    "model": "mdl_weapon_summerfest25_knuckles"
+  },
+  "WEAPON_SWORD_SUMMER_FEST_25": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_summerfest25_one_handed_sword"
+  },
+  "WEAPON_BAT_RAID_SUMMER_FEST_26": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_bat_sfest"
+  },
+  "WEAPON_BRINGER_OF_OPULENCE": {
+    "weapon_type": "OneHandedSword",
+    "model": "mdl_weapon_opulence_chui"
+  },
+  "WEAPON_DEATH_GOU": {
+    "weapon_type": "ShuangGou",
+    "model": "mdl_weapon_death_gou"
+  },
+  "WEAPON_DYNASTY_SWORD": {
+    "weapon_type": "Katana",
+    "model": "mdl_weapon_dynasty_sword"
+  }
+}

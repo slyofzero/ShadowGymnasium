@@ -1,0 +1,809 @@
+{
+  "total": 201,
+  "items": [
+    {
+      "id": "Head",
+      "display_name": ""
+    },
+    {
+      "id": "HELM_1_HW16_SET",
+      "display_name": "Pumpkin of madness"
+    },
+    {
+      "id": "HELM_2_HW16_SET",
+      "display_name": "Nightmare hat"
+    },
+    {
+      "id": "HELM_HW17_CYLINDER",
+      "display_name": "Baroness Cylinder"
+    },
+    {
+      "id": "HELM_WOODOO_HW20",
+      "display_name": "Face of the Grim Baron"
+    },
+    {
+      "id": "HELM_XMAS16_HORNS",
+      "display_name": "Christmas Trophy"
+    },
+    {
+      "id": "HELM_XMAS16_SANTA",
+      "display_name": "Frost Beard"
+    },
+    {
+      "id": "HELM_NY18_HAT",
+      "display_name": "Fur Ear-Flap"
+    },
+    {
+      "id": "HELM_VAL18_PANDA",
+      "display_name": "Adorable Panda"
+    },
+    {
+      "id": "HELM_CHNY18_TRADITIONAL",
+      "display_name": "Hat of Generous Gifts"
+    },
+    {
+      "id": "HELM_1_HW19_SET",
+      "display_name": "Feisty Vegetable"
+    },
+    {
+      "id": "HELM_2_HW19_SET",
+      "display_name": "Ghost Cap"
+    },
+    {
+      "id": "HELM_XMAS14_HORNS",
+      "display_name": "Reindeer Horns"
+    },
+    {
+      "id": "NY20_HELM_HORNS",
+      "display_name": "Christmas trophy"
+    },
+    {
+      "id": "NY20_HELM_SANTA",
+      "display_name": "Frost Beard"
+    },
+    {
+      "id": "NY20_HELM_HAT",
+      "display_name": "Fur Ear-Flap"
+    },
+    {
+      "id": "NY21_HELM_BREAD",
+      "display_name": "Croissant Hat"
+    },
+    {
+      "id": "NY21_HELM_ICED",
+      "display_name": "Ice Crown"
+    },
+    {
+      "id": "HELM_CHNY20_PANDA",
+      "display_name": "Adorable Panda"
+    },
+    {
+      "id": "HELM_CHNY20_TRADITIONAL",
+      "display_name": "Hat of Generous Gifts"
+    },
+    {
+      "id": "HELM_CHNY21_BULL",
+      "display_name": "Helmet of ferocity"
+    },
+    {
+      "id": "HELM_VAL20_WINGS",
+      "display_name": "Helm of Inspiration"
+    },
+    {
+      "id": "HELM_IND21_BLOOD",
+      "display_name": "Helm of Heaven Keeper"
+    },
+    {
+      "id": "HELM_IND21_TURBAN",
+      "display_name": "Festive Turban"
+    },
+    {
+      "id": "HELM_AE21_ROACH",
+      "display_name": "Sachem's  Roach"
+    },
+    {
+      "id": "HELM_SUMMER21_SANTA",
+      "display_name": "Unyielding Face of Winter"
+    },
+    {
+      "id": "HELM_C4_Z1_WARLOCK",
+      "display_name": "Face of Tragedy"
+    },
+    {
+      "id": "HELM_BP_S1_GUARDIAN",
+      "display_name": "Heartwood"
+    },
+    {
+      "id": "HELM_BP_S2_SKANDA",
+      "display_name": "Crown of Kali"
+    },
+    {
+      "id": "HELM_BP_S3_WIND_MAKER",
+      "display_name": "Furious Bull"
+    },
+    {
+      "id": "HELM_BP_S4_SCRIPTWRITER",
+      "display_name": "Lights, camera, action!"
+    },
+    {
+      "id": "HELM_BP_S5_TIME_SHIFTER",
+      "display_name": "Stonecold"
+    },
+    {
+      "id": "HELM_FINAL_CHAOS",
+      "display_name": "Crown of Chaos"
+    },
+    {
+      "id": "HELM_FINAL_HARMONY",
+      "display_name": "Crown of Harmony"
+    },
+    {
+      "id": "HELM_CYBER_DRAGON_HEAD",
+      "display_name": "Dragon's Thirst"
+    },
+    {
+      "id": "HELM_NY2024_SHAKO",
+      "display_name": "Grenadier's Shako"
+    },
+    {
+      "id": "HELM_CNY2024_MASK",
+      "display_name": "Daybreak's Visage"
+    },
+    {
+      "id": "HELM_FALL_24",
+      "display_name": "Poisonеd Wisdom"
+    },
+    {
+      "id": "HELM_FALL_26",
+      "display_name": "Elden Keeper"
+    },
+    {
+      "id": "HELM_AZTEC_24",
+      "display_name": "Face of Metztli"
+    },
+    {
+      "id": "HELM_NEW_YEAR_25",
+      "display_name": "Blinding Truth"
+    },
+    {
+      "id": "HELM_FOREST_DEMON_25",
+      "display_name": "Satyr's Amusement"
+    },
+    {
+      "id": "HELM_HOAXEN_25",
+      "display_name": "Сhimera Paradox"
+    },
+    {
+      "id": "HELM_FUTURIST_25",
+      "display_name": "GlitchMask"
+    },
+    {
+      "id": "HELM_AGNISSEAL",
+      "display_name": "Agni's Seal"
+    },
+    {
+      "id": "HELM_VEIL_OF_DAWN_25",
+      "display_name": "Veil of Dawn"
+    },
+    {
+      "id": "HELM_CROWN_OF_DESPAIR_26",
+      "display_name": "Diadem of Despair"
+    },
+    {
+      "id": "HELM_SHADOW_DJ_26",
+      "display_name": "Shadow DJ"
+    },
+    {
+      "id": "HEAD_INVISIBLE",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_KENJI",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_MONKEY",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_BRICK",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_NIGHT",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_VILLAIN",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_LYNX",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_CRANE",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_HERMIT",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_RHINO",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_BUTCHER",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_WASP",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_HUNTRESS",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_DISCIPLE",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_SHROUD",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_CYPHER",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_HYPERION",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_ZONE7_HERO1",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_ZONE7_HERO2",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_ZONE7_HERO3",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_ANCIENT",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_TITANS_ARMY1",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_TITANS_ARMY2",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_TITANS_ARMY3",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_TITANS_ARMY4",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_TITAN",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_SCAVENGER_1",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_SCAVENGER_2",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_SCAVENGER_4",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_SMOTHER",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_MEPHISTO",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_CORSAIR",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_BIG_CHIN",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_PRISTESS",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_LONG_HAIR",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_OPULENCE",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_RAKSHASA",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_FOREST_SPIRIT",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_RAVANA",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_BISON_SPIRIT",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_BISON_V2",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_WHISPER",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_CANDY",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_FUNGUS",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_VULCAN",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_MEGALITH",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_FISH",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_FATUM",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_SCAVEN",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_HOAXEN",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_HUNGER",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_WAR",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_SATURN",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_FUTURE_MAY",
+      "display_name": ""
+    },
+    {
+      "id": "HEAD_HUNTER",
+      "display_name": ""
+    },
+    {
+      "id": "BERSTUUK_HEAD",
+      "display_name": ""
+    },
+    {
+      "id": "HELM_HW14_WITCH",
+      "display_name": "Witch Hat"
+    },
+    {
+      "id": "HELM_HW14_PUMPKIN",
+      "display_name": "Pumpkinhead"
+    },
+    {
+      "id": "HELM_HW15_WITCH",
+      "display_name": "Witch Hat"
+    },
+    {
+      "id": "HELM_HW15_PUMPKIN",
+      "display_name": "Obsessed Pumpkin"
+    },
+    {
+      "id": "HELM_XMAS14_SANTA",
+      "display_name": "Beard of Frost"
+    },
+    {
+      "id": "HELM_STARTER_PACK",
+      "display_name": "Iron Mask"
+    },
+    {
+      "id": "HELM_LIGHT",
+      "display_name": "Light Helm"
+    },
+    {
+      "id": "HELM_KENDO_MASK",
+      "display_name": "Kendo Mask"
+    },
+    {
+      "id": "HELM_CONICAL_HAT",
+      "display_name": "Conical Hat"
+    },
+    {
+      "id": "HELM_SOLDIER_KABUTO",
+      "display_name": "Soldier’s Kabuto"
+    },
+    {
+      "id": "HELM_GABLED",
+      "display_name": "Pointed Helm"
+    },
+    {
+      "id": "HELM_GREEN_MASK",
+      "display_name": "Snake Mask"
+    },
+    {
+      "id": "HELM_CLOSED",
+      "display_name": "Close Helm"
+    },
+    {
+      "id": "HELM_SUPER_MASK",
+      "display_name": "Sacral Mask"
+    },
+    {
+      "id": "HELM_XMAS15_HORNS",
+      "display_name": "Antlers Of The Forest Spirit"
+    },
+    {
+      "id": "HELM_XMAS15_SANTA",
+      "display_name": "Face of Christmas"
+    },
+    {
+      "id": "HELM_LOBSTER",
+      "display_name": "Lobster Helm"
+    },
+    {
+      "id": "HELM_VIKING",
+      "display_name": "Longhorn"
+    },
+    {
+      "id": "HELM_BLOOD",
+      "display_name": "Blood Casque"
+    },
+    {
+      "id": "HELM_SMART_GABLED",
+      "display_name": "Parade Helm"
+    },
+    {
+      "id": "HELM_TAIL",
+      "display_name": "Plumed Headpiece"
+    },
+    {
+      "id": "HELM_KABUTO",
+      "display_name": "Kabuto"
+    },
+    {
+      "id": "HELM_HARDENED",
+      "display_name": "Hardened Helm"
+    },
+    {
+      "id": "HELM_BRONZE",
+      "display_name": "Bronze Casque"
+    },
+    {
+      "id": "HELM_SUPER_STRIPS",
+      "display_name": "Goldenhorn"
+    },
+    {
+      "id": "HELM_STEEL",
+      "display_name": "Steel Helm"
+    },
+    {
+      "id": "HELM_MANTIS",
+      "display_name": "Mantis Cap"
+    },
+    {
+      "id": "HELM_SPIKE",
+      "display_name": "Spike Helm"
+    },
+    {
+      "id": "HELM_GENERAL",
+      "display_name": "General’s Kabuto"
+    },
+    {
+      "id": "HELM_SUPER_JOKER",
+      "display_name": "Jester’s Benediction"
+    },
+    {
+      "id": "HELM_CRESCENT",
+      "display_name": "Crescent Helm"
+    },
+    {
+      "id": "HELM_MOON",
+      "display_name": "Moon Crown"
+    },
+    {
+      "id": "HELM_HORNED",
+      "display_name": "Horned Helm"
+    },
+    {
+      "id": "HELM_LEGIONER",
+      "display_name": "Legionnaire Helm"
+    },
+    {
+      "id": "HELM_IRON",
+      "display_name": "Iron Casque"
+    },
+    {
+      "id": "HELM_ASSASSIN",
+      "display_name": "Assassin's Cowl"
+    },
+    {
+      "id": "HELM_DAWN",
+      "display_name": "Dawn Tiara"
+    },
+    {
+      "id": "HELM_SUN",
+      "display_name": "Radiant Headpiece"
+    },
+    {
+      "id": "HELM_EMERALD",
+      "display_name": "Emerald Cap"
+    },
+    {
+      "id": "HELM_CRIMSON",
+      "display_name": "Copper Helm"
+    },
+    {
+      "id": "HELM_SUPER_SCARAB",
+      "display_name": "Scarab Shell"
+    },
+    {
+      "id": "HELM_SILVER",
+      "display_name": "Silver Kabuto"
+    },
+    {
+      "id": "HELM_CROWN_OF_NIGHT",
+      "display_name": "Crown of Night"
+    },
+    {
+      "id": "HELM_SNOW",
+      "display_name": "Snow Cap"
+    },
+    {
+      "id": "HELM_BEAST",
+      "display_name": "Beast Helm"
+    },
+    {
+      "id": "HELM_DARK_LEGIONER",
+      "display_name": "Dark Legionnaire Helm"
+    },
+    {
+      "id": "HELM_DARK",
+      "display_name": "Dark Mask"
+    },
+    {
+      "id": "HELM_SAMURAIS",
+      "display_name": "Samurai Helm"
+    },
+    {
+      "id": "HELM_TWO_FACED",
+      "display_name": "Two-faced Helm"
+    },
+    {
+      "id": "HELM_SUPER_HORNED",
+      "display_name": "Doom Crest"
+    },
+    {
+      "id": "HELM_TRITON",
+      "display_name": "Dreadening Mask"
+    },
+    {
+      "id": "HELM_DARKNESS",
+      "display_name": "Twilight Crown"
+    },
+    {
+      "id": "HELM_GOLDEN",
+      "display_name": "Gilded Helm"
+    },
+    {
+      "id": "HELM_RITUAL",
+      "display_name": "Ritual Headpiece"
+    },
+    {
+      "id": "HELM_KNIGHTLY",
+      "display_name": "Paragon Armet"
+    },
+    {
+      "id": "HELM_IFRIT",
+      "display_name": "Ifrit Shell"
+    },
+    {
+      "id": "HELM_CELESTIAL",
+      "display_name": "Celestial Crown"
+    },
+    {
+      "id": "HELM_ICARUS",
+      "display_name": "Avian Sallet"
+    },
+    {
+      "id": "HELM_DEMON",
+      "display_name": "Demon Crest"
+    },
+    {
+      "id": "HELM_SUPER_SAMURAI",
+      "display_name": "Mempo"
+    },
+    {
+      "id": "HELM_SPARTIAN",
+      "display_name": "Spartan Coif"
+    },
+    {
+      "id": "HELM_SUPER_PLUMED",
+      "display_name": "Imperial Plume"
+    },
+    {
+      "id": "HELM_CEREMONIAL",
+      "display_name": "Ceremonial Mask"
+    },
+    {
+      "id": "HELM_TAILED_CASQUE",
+      "display_name": "Tailed Casque"
+    },
+    {
+      "id": "HELM_HEXAPOD",
+      "display_name": "Hexapod"
+    },
+    {
+      "id": "HELM_NIGHTFALL_HEADPIECE",
+      "display_name": "Nightfall Headpiece"
+    },
+    {
+      "id": "HELM_SUPER_SECOND_WIND",
+      "display_name": "Second Wind"
+    },
+    {
+      "id": "HELM_GUARDIAN",
+      "display_name": "Guardian Helm"
+    },
+    {
+      "id": "HELM_STOUT_CASQUE",
+      "display_name": "Stout Casque"
+    },
+    {
+      "id": "HELM_ADAMANTINE_ARMET",
+      "display_name": "Adamantine Armet"
+    },
+    {
+      "id": "HELM_MASK_OF_HORROR",
+      "display_name": "Mask of Horror"
+    },
+    {
+      "id": "HELM_ASCENDANCY",
+      "display_name": "Ascendancy Helm"
+    },
+    {
+      "id": "HELM_INFERNO",
+      "display_name": "Inferno Headpiece"
+    },
+    {
+      "id": "HELM_ADVANCED_CONICAL",
+      "display_name": "Advanced Conical Helmet"
+    },
+    {
+      "id": "HELM_SUPER_PREDATOR",
+      "display_name": "Mask of Prey"
+    },
+    {
+      "id": "HELM_QUASAR",
+      "display_name": "Quasar"
+    },
+    {
+      "id": "HELM_ANGER",
+      "display_name": "Marauder"
+    },
+    {
+      "id": "HELM_CRYSTALLINE",
+      "display_name": "Crystalloid Visor"
+    },
+    {
+      "id": "HELM_SUPER_LASER",
+      "display_name": "Laserbeam Mask"
+    },
+    {
+      "id": "HELM_TUBES",
+      "display_name": "Xenon Helm"
+    },
+    {
+      "id": "HELM_CYBER_MASK",
+      "display_name": "Mandible Mask"
+    },
+    {
+      "id": "HELM_CYBER_SAMURAI",
+      "display_name": "Formics Headgear"
+    },
+    {
+      "id": "HELM_FACELESS_MASK",
+      "display_name": "Faceless's Mask"
+    },
+    {
+      "id": "HELM_PROTECTOR",
+      "display_name": "Protector's Headgear"
+    },
+    {
+      "id": "HELM_VISOR",
+      "display_name": "Elders' Visor"
+    },
+    {
+      "id": "HELM_NAVIGATORS_BREATH_MASK",
+      "display_name": "Navigator's Breath Mask"
+    },
+    {
+      "id": "HELM_UNKNOWN",
+      "display_name": "Unknown Helm"
+    },
+    {
+      "id": "HELM_C2_Z2_MONK",
+      "display_name": "Monk's Helm"
+    },
+    {
+      "id": "HELM_C2_Z3_SENTINEL",
+      "display_name": "Sentinel`s Conical Helm"
+    },
+    {
+      "id": "HELM_C1_Z4_NEO_WANDERER",
+      "display_name": "Solar Corona"
+    },
+    {
+      "id": "HELM_ANNIVERSARY_10TH",
+      "display_name": "Lunatic's Eye"
+    },
+    {
+      "id": "HELM_RAID_FUNGUS_SET",
+      "display_name": "All-Seeing Eye"
+    },
+    {
+      "id": "HELM_RAID_VOLCANO_SET",
+      "display_name": "Burning Wreath"
+    },
+    {
+      "id": "HELM_RAID_KARCER_SET",
+      "display_name": "Comatosis"
+    },
+    {
+      "id": "HELM_RAID_SUMMER_FEST_25",
+      "display_name": "Street Tempest"
+    },
+    {
+      "id": "HELM_RAID_SUMMER_FEST_26",
+      "display_name": "Rh1thm"
+    },
+    {
+      "id": "HELM_CHENGZIGUAN",
+      "display_name": "Lawmaker"
+    }
+  ]
+}

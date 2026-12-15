@@ -1,0 +1,353 @@
+{
+  "total": 87,
+  "items": [
+    {
+      "id": "NoRanged",
+      "display_name": ""
+    },
+    {
+      "id": "RANGED_HW15_SKULL",
+      "display_name": "Flame skull"
+    },
+    {
+      "id": "RANGED_HW16_SET",
+      "display_name": "Demon`s wing"
+    },
+    {
+      "id": "RANGED_HW17_NEEDLES",
+      "display_name": "Cursed Pins"
+    },
+    {
+      "id": "RANGED_HW20_SKULL",
+      "display_name": "Grim Baron's Mark"
+    },
+    {
+      "id": "RANGED_XMAS16_COOKIE",
+      "display_name": "Gingerbread Surprises"
+    },
+    {
+      "id": "RANGED_NY18_DONUT",
+      "display_name": "Juicy Donut"
+    },
+    {
+      "id": "RANGED_HW19_SET",
+      "display_name": "Harbinger of Madness"
+    },
+    {
+      "id": "NY20_RANGED_COOKIE",
+      "display_name": "Gingerbread surprises"
+    },
+    {
+      "id": "NY20_RANGED_DONUT",
+      "display_name": "Juicy Donut"
+    },
+    {
+      "id": "NY21_RANGED_SNOWRIKENS",
+      "display_name": "Fluffy Snowflakes"
+    },
+    {
+      "id": "RANGED_CHNY20_TRADITIONAL",
+      "display_name": "Burning Battle Citrus"
+    },
+    {
+      "id": "RANGED_VAL20_AXE",
+      "display_name": "Broken Hearts"
+    },
+    {
+      "id": "RANGED_IND21_KUNAI",
+      "display_name": "Blades of the Dawn"
+    },
+    {
+      "id": "RANGED_IND21_CHAKRAM",
+      "display_name": "Chackrams of Overlord"
+    },
+    {
+      "id": "RANGED_AE21_TOMAHAWK",
+      "display_name": "Сhieftain's Tomahawk"
+    },
+    {
+      "id": "RANGED_SUMMER21_ANCIENT_CHAKRAM",
+      "display_name": "Breakwaters"
+    },
+    {
+      "id": "RANGED_C4_Z1_WARLOCK_SHURIKEN",
+      "display_name": "Morning Star"
+    },
+    {
+      "id": "RANGED_BP_S1_GUARDIAN",
+      "display_name": "Marten's Bite"
+    },
+    {
+      "id": "RANGED_CHNY22_WEIGHED_KUNAI",
+      "display_name": "Steal Fang"
+    },
+    {
+      "id": "RANGED_BP_S2_SKANDA",
+      "display_name": "Sky Shard"
+    },
+    {
+      "id": "RANGED_BOAT_FESTIVAL_SUPER_SHURIKEN",
+      "display_name": "Whirlpool of Petals"
+    },
+    {
+      "id": "RANGED_BP_S3_WIND_MAKER",
+      "display_name": "Tears of the Wind"
+    },
+    {
+      "id": "RANGED_BP_S4_SCRIPTWRITER",
+      "display_name": "Film Damage"
+    },
+    {
+      "id": "RANGED_BP_S5_TIME_SHIFTER",
+      "display_name": "Chronos's Razor"
+    },
+    {
+      "id": "RANGED_SUN_CHAKRAM",
+      "display_name": "Zenith"
+    },
+    {
+      "id": "RANGED_NY2024_AXE",
+      "display_name": "Hel's Kiss"
+    },
+    {
+      "id": "RANGED_AZTEC_24",
+      "display_name": "Pain Bound"
+    },
+    {
+      "id": "RANGED_FUTURIST_25",
+      "display_name": "Furious Maria"
+    },
+    {
+      "id": "RANGED_SHADES_25",
+      "display_name": "Sons of the Eclipse"
+    },
+    {
+      "id": "RANGED_BLASTER_ROGUESFORTUNE_25",
+      "display_name": "Rogue's Fortune"
+    },
+    {
+      "id": "RANGED_NEEDLES_NEMESIS_STINGER_25",
+      "display_name": "Sting of Nemesis"
+    },
+    {
+      "id": "RANGED_WINDS_HARMONY_25",
+      "display_name": "Wind’s Harmony"
+    },
+    {
+      "id": "RANGED_PATH_OF_HERESY_25",
+      "display_name": "Path of Heresy"
+    },
+    {
+      "id": "RANGED_VALOR_AND_DISCIPLINE_26",
+      "display_name": "Valor and Discipline"
+    },
+    {
+      "id": "RANGED_FISH",
+      "display_name": ""
+    },
+    {
+      "id": "RANGED_WAR_AXES",
+      "display_name": ""
+    },
+    {
+      "id": "ABILITY_SATURN_BLASTER",
+      "display_name": ""
+    },
+    {
+      "id": "ABILITY_ROOT_POTION",
+      "display_name": ""
+    },
+    {
+      "id": "RANGED_XMAS14_SNOWBALLS",
+      "display_name": "Snowballs"
+    },
+    {
+      "id": "RANGED_XMAS15_SNOWBALLS",
+      "display_name": "Snow charges"
+    },
+    {
+      "id": "RANGED_THROWING_DAGGERS",
+      "display_name": "Throwing Daggers"
+    },
+    {
+      "id": "RANGED_SHURIKENS",
+      "display_name": "Shurikens"
+    },
+    {
+      "id": "RANGED_SUPER_CHAKRAM_BLADES",
+      "display_name": "Harvester of Souls"
+    },
+    {
+      "id": "RANGED_KUNAI",
+      "display_name": "Kunai"
+    },
+    {
+      "id": "RANGED_ASSASSIN_KUNAI",
+      "display_name": "Assassin's Kunai"
+    },
+    {
+      "id": "RANGED_HUNTERS_KNIVES",
+      "display_name": "Hunter's Knives"
+    },
+    {
+      "id": "RANGED_SILVER_SHURIKENS",
+      "display_name": "Silver Shurikens"
+    },
+    {
+      "id": "RANGED_SUPER_SHURIKEN",
+      "display_name": "Star Blade"
+    },
+    {
+      "id": "RANGED_HUNTING_KUNAI",
+      "display_name": "Steel Darts"
+    },
+    {
+      "id": "RANGED_CHAKRAM",
+      "display_name": "Chakram"
+    },
+    {
+      "id": "RANGED_HEAVY_SHURIKENS",
+      "display_name": "Weighted Shurikens"
+    },
+    {
+      "id": "RANGED_THROWING_SPIKES",
+      "display_name": "Throwing Spikes"
+    },
+    {
+      "id": "RANGED_SUPER_AXES",
+      "display_name": "Bat Wings"
+    },
+    {
+      "id": "RANGED_NEEDLE",
+      "display_name": "Needles"
+    },
+    {
+      "id": "RANGED_SHURIKEN_OF_DARKNESS",
+      "display_name": "Shurikens of Night"
+    },
+    {
+      "id": "RANGED_GHOST_KUNAI",
+      "display_name": "Ghostly Kunai"
+    },
+    {
+      "id": "RANGED_ASSASSINS_DAGGER",
+      "display_name": "Assassin's Daggers"
+    },
+    {
+      "id": "RANGED_SUPER_KUNAI",
+      "display_name": "Lunar Knives"
+    },
+    {
+      "id": "RANGED_ANCIENT_CHAKRAM",
+      "display_name": "Ancient Chakram"
+    },
+    {
+      "id": "RANGED_BEAST_AXES",
+      "display_name": "Beast Axes"
+    },
+    {
+      "id": "RANGED_KUNAI_OF_WIND",
+      "display_name": "Kunai of the Wind"
+    },
+    {
+      "id": "RANGED_SUPER_DAGGERS",
+      "display_name": "Crystalline Spikes"
+    },
+    {
+      "id": "RANGED_DRAGON_WINGS",
+      "display_name": "Dragon Wings"
+    },
+    {
+      "id": "RANGED_CHAKRAM_OF_MASTER",
+      "display_name": "Keen Chakram"
+    },
+    {
+      "id": "RANGED_WEIGHED_KUNAI",
+      "display_name": "Weighed Kunai"
+    },
+    {
+      "id": "RANGED_THROWING_SICKLES",
+      "display_name": "Throwing Sickles"
+    },
+    {
+      "id": "RANGED_SUPER_BOOMERANG",
+      "display_name": "Piercers"
+    },
+    {
+      "id": "RANGED_THROWING_AXE",
+      "display_name": "Throwing Axes"
+    },
+    {
+      "id": "RANGED_CIRCULAR_SAW",
+      "display_name": "Circular Saws"
+    },
+    {
+      "id": "RANGED_BLASTER",
+      "display_name": "Incinerator"
+    },
+    {
+      "id": "RANGED_SUPER_MINE",
+      "display_name": "Landmines"
+    },
+    {
+      "id": "RANGED_LOTOS",
+      "display_name": "Lotos of Pain"
+    },
+    {
+      "id": "RANGED_THORNS",
+      "display_name": "Mortal Thorns"
+    },
+    {
+      "id": "RANGED_SUPER_BLADE",
+      "display_name": "Dissecting Blade"
+    },
+    {
+      "id": "RANGED_UNKNOWN",
+      "display_name": "Unknown Ranged Weapon"
+    },
+    {
+      "id": "RANGED_TITANS_HARPOON",
+      "display_name": ""
+    },
+    {
+      "id": "GlaivebowArrow",
+      "display_name": ""
+    },
+    {
+      "id": "GlaivebowArrow",
+      "display_name": ""
+    },
+    {
+      "id": "RANGED_C2_Z2_MONK_SHURIKEN",
+      "display_name": "Monk's Shurikens"
+    },
+    {
+      "id": "RANGED_C2_Z3_SENTINEL_SHURIKEN",
+      "display_name": "Sentinel`s Blades"
+    },
+    {
+      "id": "RANGED_C1_Z4_NEO_WANDERER",
+      "display_name": "Photons"
+    },
+    {
+      "id": "RANGED_ANNIVERSARY_10TH",
+      "display_name": "Harpy's Bite"
+    },
+    {
+      "id": "RANGED_RAID_FUNGUS_SET",
+      "display_name": "Spore Carriers"
+    },
+    {
+      "id": "RANGED_RAID_VOLCANO_SET",
+      "display_name": "Dragon's Tear"
+    },
+    {
+      "id": "RANGED_KARCER_HUNGER_SET",
+      "display_name": "Snake Reaper"
+    },
+    {
+      "id": "RANGED_LOTUS_MINE",
+      "display_name": "Lotus Unleashed"
+    }
+  ]
+}
