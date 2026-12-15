@@ -68,3 +68,28 @@ To train generalist combat policies and implement curriculum learning, the envir
   - Define composite observation dictionary (numeric vector state + optional grayscale frame capture).
 - [ ] **Episode Reset & Auto-Rematch**:
   - Implement fast in-memory soft reset upon match completion (rewriting HP and resetting clock without exiting to `MapScene`).
+
+---
+
+## 4. APK Cleanup: Distraction-Free & Size-Optimized Build
+
+- [ ] **Remove All Ads, Offers, Promo Tabs, & Pop-Ups (In-APK):**
+  - Neutralize all ad SDKs and interstitial triggers directly in the APK (e.g., `AppLovinFullscreenActivity` on fight exit, rewarded/banner ad hooks).
+  - Disable all Daily Offer, Starter Pack, and Special Offer pop-ups (including the `"Daily Offer"` / `"Starter Pack"` dialogs, bottom-left timer icon, and promo/offer UI tabs or notification badges).
+- [ ] **Remove All Dialogues & Random Event Prompts (In-APK):**
+  - Bypass/remove all NPC dialogue boxes, story cutscenes, Sensei/May/Boss pre-fight and post-fight speech overlays, random event pop-ups, and tutorial/reminder dialogs so navigation and combat transitions are completely uninterrupted.
+- [ ] **Equipment Tab Polish (`users.xml` / Localization):**
+  - Filter out or fix unlocked items in `users.xml` that display missing icons or raw `%error%` localization strings.
+- [ ] **APK Size Optimization (CDN Pack Trimming):**
+  - Strip optional CDN bundles (`CLANS`, `EVENTS/*`, `OFFERS/*`, `VOLCANO_SET`, `AZTEC_24`, and unused zones) using the tier guide in [05_OFFLINE_BUNDLES_AND_CDN.md](modding/docs/05_OFFLINE_BUNDLES_AND_CDN.md) to keep future APKs lightweight.
+
+---
+
+## 5. Combat Mechanics & Fight-Flow Cleanup
+
+- [ ] **Investigate "Shocked" (Disarm) Mechanics & Telemetry Visibility:**
+  - Investigate how `Shocked` is decided in `libil2cpp.so` (why high-zone/scaled opponents trigger Shock almost every other attack compared to natural gameplay, and how `StrikeData+0x6A` / `FCJBEKHDLAF.BNGIPHBMKNM` interacts with raw damage / difficulty ratios).
+  - Verify whether losing a weapon after being shocked (disarm state for both player and opponent) is visible in `stream_telemetry.py` / `telemetry_streamer.js` (`EQUIPMENT_INFO` or live `STATE`), and expose a clean `is_disarmed` / `has_weapon` telemetry field if missing.
+- [ ] **Remove Filler Fight Loading Animations:**
+  - Investigate and skip/strip filler fight loading transitions and pre-fight intro/splash animations so fights load directly into combat.
+- [ ] *(Tracked in Section 4 above)* Remove all ad/purchase popups & tabs, and remove May / random NPC dialogues triggered out of the blue.

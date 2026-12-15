@@ -67,6 +67,7 @@ Shadow Fight 2/
 │   ├── game_actions.py                <-- In-engine combat flow controller (Start, Pause, Resume, Exit)
 │   ├── tick_controller.py            <-- Master timing controller (Freeze, Nx Speed, Unfreeze, Step)
 │   ├── stream_telemetry.py            <-- Live JSON telemetry & hit event streamer (NDJSON/Pretty)
+│   ├── pick_fight.py                  <-- Interactive & CLI weapon-group opponent & loadout picker
 │   └── frida/                         <-- Standalone JavaScript hooks loaded by Python
 │       ├── engine_harness.js          <-- Action controller & physics tick hook
 │       ├── game_actions.js            <-- Main-thread scene update queue hook
@@ -93,7 +94,10 @@ Shadow Fight 2/
 │   │   ├── SF2_Modded_v6.apk          (333.23 MB - Act 1 Map cold boot + Dojo menu restoration build)
 │   │   ├── SF2_Modded_v7.apk          (342.91 MB - Embedded Frida Gadget milestone build)
 │   │   ├── SF2_Modded_v8.apk          (342.90 MB - Unconditional Frida Gadget load on every boot)
-│   │   └── SF2_Modded_v9.apk          (Target for future modded builds)
+│   │   ├── SF2_Modded_v9.apk          (344.97 MB - Android 11 split-flag stripped build)
+│   │   ├── SF2_Modded_v10.apk         (403.55 MB - Embedded Max Level 52 save profile build)
+│   │   ├── SF2_Modded_v11.apk         (403.56 MB - Max Level 52 + 328 clean equippable items unlocked)
+│   │   └── SF2_Modded_v12.apk         (567.87 MB - Bundled ZONE_RAID, CLANS, VOLCANO_SET, AZTEC_24 packs for Asteroid & special magics)
 │   └── scripts/
 │       └── install_apk.ps1            <-- PowerShell helper for automated ADB installs
 │
@@ -108,19 +112,22 @@ Shadow Fight 2/
     │   ├── 06_STARTUP_SMALI_HOOK.md
     │   ├── 07_BUILD_AND_SIGNING_PIPELINE.md
     │   ├── 08_ENGINE_CONTROLLER_AND_RL_HARNESS.md
-    │   └── 09_HEADLESS_AND_CONTAINERIZED_RUNTIMES.md
+    │   ├── 09_HEADLESS_AND_CONTAINERIZED_RUNTIMES.md
+    │   ├── 10_ROSTER_AND_ARENAS_CATALOG.md
+    │   └── 11_OPPONENT_CATALOG_AND_SELECTOR.md
     ├── packages/                      <-- Upstream and repacked packages
     │   ├── Shadow+Fight+2_2.46.0_APKPure.xapk      (Original multi-split XAPK)
     │   └── Shadow_Fight_2_Modded_Cyberpunk.xapk    (Modified multi-split XAPK)
     ├── pipeline/                      <-- Core automation & save utilities
     │   ├── build_cat_blasters.py      <-- Master builder, patcher, & signer
+    │   ├── build_opponent_catalog.py  <-- Weapon-categorized opponent catalog builder
     │   ├── build_standalone_apk.py    <-- Split-to-monolithic APK builder & signer
     │   ├── download_all_story_packs.py<-- Multi-threaded CDN pack downloader
     │   ├── catalog_gamedata.py        <-- Versional configs & game string cataloger
     │   ├── check_live_users.py        <-- Live save XML validator
     │   └── prepare_shogun_save.py     <-- Save generator for boss progression
     ├── assets/                        <-- Extracted & modified game textures, saves, & packs
-    │   ├── downloaded_gamedata/       <-- 30 pre-bundled packages & packs.xml
+    │   ├── downloaded_gamedata/       <-- 35 pre-bundled packages (454.61 MB; see docs/05_OFFLINE_BUNDLES_AND_CDN.md) & packs.xml
     │   ├── userdata/                  <-- Pre-configured completed save & hashes
     │   ├── smali/                     <-- Startup hook sources (AssetExtractor, MultiDexApplication)
     │   ├── icons/                     <-- Custom launcher artwork (cat_blasters_icon_512.png)
@@ -309,6 +316,9 @@ This log tracks every experiment, tool, and modification attempted in this works
 | **73** | Automated Host ReDroid Setup Script & Multi-Container Docker Stack (`setup.sh`, `docker-compose.yml`) | ✅ Succeeded | Authored `setup.sh` automating Linux host packages (`adb`, `ca-certificates`, `curl`, `wget`, `jq`, `kmod`), `binder_linux` module loading, `/dev/binderfs` mount, systemd persistence (`binderfs.service`), `/data/redroid` directory creation, and Docker permissions. Updated `docker-compose.yml` with `redroid` (Android 11, software guest GPU mode, ADB :5555, Frida :27042), `scrcpy-web` (browser Web GUI streaming to :8000), and `sf2-harness` RL container. Created `.env.example` and added `make setup`, `make redroid-up`, `make redroid-down` targets to `Makefile`. Verified live on VM: executed `setup.sh` via `vm-bridge`, verified package installations, validated systemd service link, verified `/dev/binderfs`, and verified Docker Compose configuration syntax. | None. Multi-container architecture cleanly isolates headless Android OS, browser streaming GUI, and Python RL harness. |
 | **74** | ReDroid Android 11 Package Resolution & Live Game Boot (`SF2_Modded_v9.apk`, `boot_game.sh`) | ✅ Succeeded | Transferred and installed `SF2_Modded_v9.apk` (which strips the Android 11 `isSplitRequired="true"` attribute) onto ReDroid via ADB. Handled ARM64 `libfrida-gadget.so` binary translation crash guard under x86_64 `libndk_translation`. Created `scripts/boot_game.sh` and wired into `make boot`. Launched activity `com.nekki.utils.activity.FCMNekkiUnityPlayerActivity`. Captured live 1080p frame verifying the game process is running (`u0_a116 PID 2367`) and rendering the Shadow Fight 2 title screen live in the browser at `http://localhost:8000`. | Android 11 Package Manager rejected `v8` due to `INSTALL_FAILED_MISSING_SPLIT` because of `isSplitRequired="true"`; deploying `v9` resolved the requirement. ARM64 Frida Gadget JIT translation conflicts with x86_64 NDK translation; disabling gadget allows native Unity engine to initialize cleanly under CPU emulation. |
 | **75** | Automation Scripts Environment Auto-Bootstrap & Namespace Resolution (`scripts/*.py`, `make.bat`, `Makefile`) | ✅ Succeeded | Resolved failure when running automation scripts (`game_actions.py`, `stream_telemetry.py`, `engine_controller.py`, `tick_controller.py`, `start_frida_service.py`) directly from terminal. Identified three compounding root causes: (1) Running `python` without explicitly activating `.venv` invoked global system Python which lacked `frida`; (2) Python 3.3+ namespace package resolution treated the `scripts/frida/` directory of JS files as an importable module named `frida`, masking the real package and throwing `AttributeError: module 'frida' has no attribute 'get_device_manager'`; (3) Executing scripts directly set `sys.path[0]` to `scripts/`, causing `from scripts.common import ...` to fail with `ModuleNotFoundError`. Injected automatic repo root path setup and `_ensure_environment()` bootstrap across all automation scripts to auto re-exec via `.venv/Scripts/python.exe` when called from system Python. Added fallback imports (`from common import ...`) and added `actions`, `telemetry`, `engine`, and `tick` targets to `make.bat` and `Makefile`. Verified live on BlueStacks with instant screenshot and live telemetry stream. | Direct script invocation from terminal or subdirectories altered Python's `sys.path` and triggered namespace collisions with the local `frida/` directory. Auto-detecting the virtual environment and bootstrapping `sys.path` guarantees seamless execution regardless of shell context or active virtualenv. |
+| **76** | Embedded Max-Level (`Level="52"`) Save Profile in APK (`SF2_Modded_v10.apk`) | ✅ Succeeded | Updated `modding/assets/userdata/users.xml` and `users_backup.xml` to `Level="52"`, `Strength="52"`, `Stamina="52"` and recalculated their uppercase MD5 `.hash` files (`4AA55545F753CC1765BD6B2B0AE5D426`). Bumped the extraction marker in `modding/assets/smali/AssetExtractor.smali` from `.provisioned_v4` to `.provisioned_v5` so upgrades re-deploy the updated save. Updated `modding/pipeline/build_cat_blasters.py` to protect `v1`–`v9` and output `bluestacks/apks/SF2_Modded_v10.apk` (`403.55 MB`). Installed on BlueStacks (`127.0.0.1:5555`) and visually verified `52 MAX` on `MapScene` via `screenshot.py`. | None. |
+| **77** | All Clean Equippable Gear Unlocked in Save Profile (`SF2_Modded_v11.apk`) | ✅ Succeeded | Audited all 775 `ShopDb` items across `Weapon`, `Armor`, `Helm`, `Ranged`, and `Magic`: identified 166 internal/AI-only items with `icon == ""` and ~275 items referencing unloaded `CLANS` / `ZONE_RAID` / unbundled seasonal/offer packs. Filtered to 328 clean equippable items with valid icons and loaded packs, added them to `users.xml` & `users_backup.xml` (MD5 `5BA69FE530464025358D760D1A87C161`), bumped `AssetExtractor.smali` to `.provisioned_v7`, and built `bluestacks/apks/SF2_Modded_v11.apk` (`403.56 MB`). | **To-Do (Future):** Any remaining items in the Equipment tab with missing icons or raw/incorrect localization names (plus `CLANS`/`ZONE_RAID` items and cross-zone magic move resolution like `MAGIC_ASTEROID`) are deferred to future passes. |
+| **78** | `MAGIC_ASTEROID` & Special Magic Pack Bundling (`SF2_Modded_v12.apk`) | ✅ Succeeded | Extracted decrypted `moves.xml` from memory via `CGALNIOABHK.CMDOHLDFLLF` (`0x3443740`) and confirmed `MagicAsteroidPlayer`, `MagicAsteroidMiddle`, `ShopMagicAsteroidPlayer`, and `ShopMagicTryOnAsteroidPlayer` require `PackName="ZONE_RAID"` (plus `magic_asteroid_player.bytes` and `magic_asteroid_middle_1.bytes`), which was absent from the 31 bundled packs. Downloaded `ZONE_RAID` (`98.39 MB`), `CLANS` (`68.74 MB`), `VOLCANO_SET` (`7.82 MB`), and `AZTEC_24` (`3.38 MB`) from Nekki's CDN, registered all 35 packs in `packs.xml` (MD5 `BF35AECCFD596A8CB27B1ED62594C7C2`), bumped `AssetExtractor.smali` to `.all_packs_v3`, and built/signed `bluestacks/apks/SF2_Modded_v12.apk` (`567.87 MB`). Verified `LDHBHPILNMA` loaded moves increased from `881` to `1085` (including `MagicAsteroid`, `MagicDeathRay`, `MagicAcidCloud`, `MagicVolcano`) and `MAGIC_ASTEROID` casts in-game. | Earlier `v11` only bundled 31 story/event/offer packs, causing `CGALNIOABHK.JIOCLOBELJJ` to skip `ZONE_RAID` move definitions at startup. |
 
 
 
