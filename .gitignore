@@ -51,5 +51,8 @@ $RECYCLE.BIN/
 build_cache/
 modding/build_cache/
 
+# Offline CDN Asset Bundles (fetch via modding/pipeline/download_all_story_packs.py)
+modding/assets/downloaded_gamedata/bundles/
+
 # Exception: keep directory placeholder files
 !.gitkeep
